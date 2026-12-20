@@ -64,6 +64,9 @@ def _kill_tree(proc: QProcess) -> None:
         proc.kill()
 
 
+CANCEL_WAIT_MS = 2000  # iptal edilen kalıcı işçinin kapanması için en uzun bekleme
+
+
 class Worker(QObject):
     """Tek bir işçi süreci. Aynı anda yalnızca bir iş çalışır."""
 
@@ -216,9 +219,11 @@ class Worker(QObject):
             return
         if not self._live:
             return
-        self._live = False
         if self._cancelled:  # iptal, sonuç süreç kapanmadan gelse de geçerli
-            self._error = "İptal edildi."
+            self._reap_server()
+            self._drop_server("")
+            return
+        self._live = False
         ok = bool(msg.get("ok")) and not self._error
         if not ok and not self._error:
             self._error = "İşlem başarısız oldu. Ayrıntılar log panelinde."
@@ -244,6 +249,16 @@ class Worker(QObject):
         self._read_server_stderr()
         self._drop_server(f"Kalıcı işçi beklenmedik şekilde kapandı (çıkış kodu {exit_code}). "
                           "Ayrıntılar log panelinde.")
+
+    def _reap_server(self) -> None:
+        """İptalde öldürülen ama henüz kapanmamış işçiyi bekler; yeni istek ona yazılmasın."""
+        server = self._server
+        if server is None:
+            return
+        server.blockSignals(True)
+        if server.state() != QProcess.ProcessState.NotRunning and not server.waitForFinished(CANCEL_WAIT_MS):
+            _kill_tree(server)
+            server.waitForFinished(CANCEL_WAIT_MS)
 
     def _drop_server(self, error: str) -> None:
         """Kalıcı işçi kapandı (boşta kaldı, çöktü ya da iptal edildi)."""

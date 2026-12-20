@@ -227,6 +227,31 @@ def test_worker_sends_line_jobs_to_persistent_process(qtbot, tmp_path):
     assert not worker.server_running()
 
 
+def test_cancel_when_reply_arrives_before_process_dies(qtbot, tmp_path, monkeypatch):
+    """İptal anında sonuç, süreç ölmeden gelebilir: ölmekte olan işçi yeni isteğe verilmemeli."""
+    from otoaltyazi.ui import worker as worker_mod
+
+    real_kill, calls = worker_mod._kill_tree, []
+
+    def late_kill(proc):
+        calls.append(proc)
+        if len(calls) > 1:  # ilk öldürme gecikmiş gibi davransın
+            real_kill(proc)
+
+    monkeypatch.setattr(worker_mod, "_kill_tree", late_kill)
+    monkeypatch.setattr(worker_mod, "CANCEL_WAIT_MS", 200)
+    worker = worker_mod.Worker(keep_alive=True)
+    args = ["retranscribe", "--project", str(tmp_path / "yok.json"), "--start", "1", "--end", "2"]
+    try:
+        with qtbot.waitSignal(worker.finished, timeout=60000) as signal:
+            worker.start_cli(args)
+            worker.cancel()
+        assert signal.args[0] is False and signal.args[2] == "İptal edildi."
+        assert not worker.server_running()
+    finally:
+        worker.shutdown_server()
+
+
 def test_worker_without_keep_alive_spawns_each_time(qtbot, tmp_path):
     from otoaltyazi.ui.worker import Worker
 

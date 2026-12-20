@@ -20,8 +20,8 @@ jobs:
     env:
       PYTHONUTF8: "1"
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: pip
@@ -31,7 +31,7 @@ jobs:
       - name: Testler
         env:
           QT_QPA_PLATFORM: offscreen
-        run: python -m pytest -q --deselect tests/test_theme.py::test_theme_menu_applies_and_persists
+        run: python -m pytest -q -rs --deselect tests/test_theme.py::test_theme_menu_applies_and_persists
       # Tema menüsü testi görünmez (offscreen) modda çalışmaz.
       - name: Tema testleri
         run: python -m pytest -q tests/test_theme.py
