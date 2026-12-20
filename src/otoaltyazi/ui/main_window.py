@@ -1293,7 +1293,7 @@ def _set_app_user_model_id() -> None:
     try:
         import ctypes
 
-        ctypes.windll.shell32.SetCurrentProcessExplicitAppUserModelID("OtoVideoAltyazi.Uygulama")
+        ctypes.windll.shell32.SetCurrentProcessExplicitAppUserModelID("Altyazar.Uygulama")
     except (AttributeError, OSError):
         pass
 

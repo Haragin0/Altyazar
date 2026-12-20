@@ -1,4 +1,4 @@
-# OtoVideoAltyazı
+# Altyazar
 
 Herhangi bir videonun (yerel dosya ya da link) konuşmasını otomatik olarak yazıya döker, seçtiğiniz dil(ler)e çevirir ve altyazı olarak ekler.
 
@@ -23,9 +23,9 @@ Herhangi bir videonun (yerel dosya ya da link) konuşmasını otomatik olarak ya
 
 ## Kurulum dosyası (Python gerekmez)
 
-Windows 10 ya da 11 (64 bit) gerekir. [Releases](https://github.com/quantumpunch/OtoVideoAltyazi/releases/latest) sayfasından `OtoVideoAltyazi-Kurulum-<sürüm>.exe` dosyasını indirip çalıştırın. Dosya dijital imzalı olmadığı için Windows "bilinmeyen yayımcı" uyarısı gösterebilir: **Ek bilgi → Yine de çalıştır**. Kurulum:
+Windows 10 ya da 11 (64 bit) gerekir. [Releases](https://github.com/quantumpunch/Altyazar/releases/latest) sayfasından `Altyazar-Kurulum-<sürüm>.exe` dosyasını indirip çalıştırın. Dosya dijital imzalı olmadığı için Windows "bilinmeyen yayımcı" uyarısı gösterebilir: **Ek bilgi → Yine de çalıştır**. Kurulum:
 - Python, uygulama ve ffmpeg'i içerir; bilgisayara ayrıca bir şey kurmanız gerekmez.
-- Kullanıcı klasörüne kurulur (`%LOCALAPPDATA%\Programs\OtoVideoAltyazi`), yönetici izni istemez. Başlat menüsüne (isteğe bağlı olarak masaüstüne) kısayol ekler.
+- Kullanıcı klasörüne kurulur (`%LOCALAPPDATA%\Programs\Altyazar`), yönetici izni istemez. Başlat menüsüne (isteğe bağlı olarak masaüstüne) kısayol ekler.
 - İlk açılışta kurulum sihirbazı gelir. Sihirbaz ve **Araçlar** menüsü gerekenleri bir kez indirir:
   - **GPU desteğini kur** (~600 MB): NVIDIA ekran kartı için CUDA kütüphaneleri. Sistem kontrolü ekran kartını bulup kütüphaneleri bulamazsa bu düğmeyi gösterir. Kurulmazsa uygulama işlemciyle (daha yavaş) çalışır.
   - **Yerel dil modelini hazırla** (~5,5 GB) ve **NLLB çeviri modelini hazırla** (~5,5 GB indirme): çevrimdışı çeviri motorları.
@@ -35,8 +35,8 @@ Windows 10 ya da 11 (64 bit) gerekir. [Releases](https://github.com/quantumpunch
 **Paketi oluşturmak** (proje klasöründe, geliştirme ortamı kuruluyken):
 
 ```powershell
-.\.venv\Scripts\python scripts\paket_olustur.py             # dist\OtoVideoAltyazi\ (taşınabilir klasör)
-.\.venv\Scripts\python scripts\paket_olustur.py --kurulum   # + dist\OtoVideoAltyazi-Kurulum-<sürüm>.exe
+.\.venv\Scripts\python scripts\paket_olustur.py             # dist\Altyazar\ (taşınabilir klasör)
+.\.venv\Scripts\python scripts\paket_olustur.py --kurulum   # + dist\Altyazar-Kurulum-<sürüm>.exe
 ```
 
 - **Nasıl çalışır:**
@@ -47,7 +47,7 @@ Windows 10 ya da 11 (64 bit) gerekir. [Releases](https://github.com/quantumpunch
 - **ffprobe gerekmez:** video bilgisi (süre, boyut, kodekler, kare hızı) uygulamanın kendi PyAV kütüphanesiyle okunur; pakete yalnızca ffmpeg.exe girer. Eski bir kurulumun üzerine kurulurken kalan ffprobe.exe silinir. ffmpeg'i kendiniz kurduysanız ffprobe'un yanında olması da gerekmez.
 - **Kurulum dosyası** için [Inno Setup 6](https://jrsoftware.org/isinfo.php) gerekir: `winget install JRSoftware.InnoSetup`. Kurulum betiği `paket\kurulum.iss` dosyasıdır.
 - **ffmpeg lisansı:** paketteki ffmpeg, Gyan Doshi'nin GPL-3.0 lisanslı derlemesidir. Lisans metni ve kaynak kod bağlantıları paketteki `ffmpeg\` klasöründedir.
-- **Taşınabilir kullanım:** `dist\OtoVideoAltyazi\` klasörü kurulum yapmadan başka bir yere kopyalanıp `OtoVideoAltyazi.bat` ile de açılabilir.
+- **Taşınabilir kullanım:** `dist\Altyazar\` klasörü kurulum yapmadan başka bir yere kopyalanıp `Altyazar.bat` ile de açılabilir.
 
 ## Kurulum (Windows, kaynak koddan)
 
@@ -97,7 +97,7 @@ Whisper modeli (`large-v3` ~3 GB) ilk transkriptte otomatik olarak `models\whisp
 
 ### Masaüstü uygulaması
 
-`OtoVideoAltyazi.bat` dosyasına çift tıklayın. Konsoldan başlatmak için:
+`Altyazar.bat` dosyasına çift tıklayın. Konsoldan başlatmak için:
 
 ```powershell
 .\.venv\Scripts\python -m otoaltyazi
@@ -506,7 +506,7 @@ Bütün ölçümler, denenip bırakılan seçenekler ve sınırlar: [docs/olcuml
   - Komut satırında: `.\.venv\Scripts\python -m otoaltyazi.ytdlp_update` (ya da `pip install -U yt-dlp`).
   - Uygulamanın yeni bir sürümü kurulduğunda paketteki yt-dlp sürümü temiz kurulur; daha eskiyse sistem kontrolü yeniden güncellemeyi önerir.
   - YouTube için [Deno](https://deno.com) gerekebilir; sistem kontrolü bunu da bildirir. Yalnızca indirme hakkınız olan içerikleri indirin.
-- **Dosya konumları:**
+- **Dosya konumları** (klasör adı uygulamanın eski adı OtoVideoAltyazı'dan kalmadır; değişmediği için eski ayarlar ve modeller korunur):
   - Ayarlar: `%APPDATA%\OtoVideoAltyazi\settings.json`; ortak sözlük: `%APPDATA%\OtoVideoAltyazi\ortak_sozluk.json`
   - Günlük ve önbellek: `%LOCALAPPDATA%\OtoVideoAltyazi` (kalıcı işçinin günlüğü `logs\kalici-isci.log`)
   - Modeller: `models\`

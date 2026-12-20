@@ -28,7 +28,7 @@ class NavRail(QFrame):
         layout.setSpacing(6)
         self.logo = QLabel(self)
         self.logo.setFixedSize(44, 44)
-        self.logo.setToolTip("OtoVideoAltyazı")
+        self.logo.setToolTip("Altyazar")
         layout.addWidget(self.logo)
         layout.addSpacing(12)
 

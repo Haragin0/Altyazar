@@ -29,7 +29,7 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/quantumpunch/OtoVideoAltyazi"
+Homepage = "https://github.com/quantumpunch/Altyazar"
 
 [project.optional-dependencies]
 gpu = [  # otoaltyazi.gpu.GPU_PACKAGES ile aynı olmalı

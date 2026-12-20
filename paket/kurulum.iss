@@ -1,17 +1,17 @@
-﻿; OtoVideoAltyazı kurulum dosyası (Inno Setup 6).
-; Doğrudan derlemeyin: scripts\paket_olustur.py --kurulum önce dist\OtoVideoAltyazi\ paketini oluşturur,
+﻿; Altyazar kurulum dosyası (Inno Setup 6).
+; Doğrudan derlemeyin: scripts\paket_olustur.py --kurulum önce dist\Altyazar\ paketini oluşturur,
 ; sonra bu dosyayı /DSurum, /DKaynak ve /DCikti değerleriyle derler.
 
 #ifndef Surum
   #define Surum "0.0.0"
 #endif
 #ifndef Kaynak
-  #define Kaynak "..\dist\OtoVideoAltyazi"
+  #define Kaynak "..\dist\Altyazar"
 #endif
 #ifndef Cikti
   #define Cikti "..\dist"
 #endif
-#define Ad "OtoVideoAltyazı"
+#define Ad "Altyazar"
 
 [Setup]
 AppId={{8F2C6A51-4B7E-4E0B-9C1D-3A5E7B9D2F14}
@@ -20,11 +20,11 @@ AppVersion={#Surum}
 AppVerName={#Ad} {#Surum}
 AppPublisher={#Ad}
 ; Kullanıcı klasörüne kurulur: yönetici izni gerekmez, GPU desteği ve modeller sonradan yazılabilir.
-DefaultDirName={localappdata}\Programs\OtoVideoAltyazi
+DefaultDirName={localappdata}\Programs\Altyazar
 PrivilegesRequired=lowest
 DisableProgramGroupPage=yes
 OutputDir={#Cikti}
-OutputBaseFilename=OtoVideoAltyazi-Kurulum-{#Surum}
+OutputBaseFilename=Altyazar-Kurulum-{#Surum}
 SetupIconFile={#Kaynak}\simge.ico
 UninstallDisplayIcon={app}\simge.ico
 UninstallDisplayName={#Ad}
@@ -45,6 +45,10 @@ Name: "english"; MessagesFile: "compiler:Default.isl"
 Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{cm:AdditionalIcons}"
 
 [InstallDelete]
+; 0.3.0'a kadar uygulamanın adı OtoVideoAltyazı'ydı: eski adlı kısayollar ve başlatıcı kalmasın.
+Type: files; Name: "{autoprograms}\OtoVideoAltyazı.lnk"
+Type: files; Name: "{autodesktop}\OtoVideoAltyazı.lnk"
+Type: files; Name: "{app}\OtoVideoAltyazi.bat"
 ; Güncellemede uygulamanın eski dosyaları kalmasın (kurulan GPU kütüphanelerine dokunulmaz).
 Type: filesandordirs; Name: "{app}\python\Lib\site-packages\otoaltyazi"
 ; 0.2.0'a kadar paketlenen ffprobe artık kullanılmıyor (~230 MB).
@@ -59,9 +63,9 @@ Source: "{#Kaynak}\*"; DestDir: "{app}"; Flags: ignoreversion recursesubdirs cre
 
 [Icons]
 Name: "{autoprograms}\{#Ad}"; Filename: "{app}\python\pythonw.exe"; Parameters: "-s -m otoaltyazi"; \
-    WorkingDir: "{app}"; IconFilename: "{app}\simge.ico"; AppUserModelID: "OtoVideoAltyazi.Uygulama"
+    WorkingDir: "{app}"; IconFilename: "{app}\simge.ico"; AppUserModelID: "Altyazar.Uygulama"
 Name: "{autodesktop}\{#Ad}"; Filename: "{app}\python\pythonw.exe"; Parameters: "-s -m otoaltyazi"; \
-    WorkingDir: "{app}"; IconFilename: "{app}\simge.ico"; AppUserModelID: "OtoVideoAltyazi.Uygulama"; \
+    WorkingDir: "{app}"; IconFilename: "{app}\simge.ico"; AppUserModelID: "Altyazar.Uygulama"; \
     Tasks: desktopicon
 
 [Run]

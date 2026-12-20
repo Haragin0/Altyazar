@@ -1,20 +1,20 @@
 """Python kurmadan çalışan kurulum paketini oluşturur.
 
 Kullanım (proje klasöründe):
-    .venv\\Scripts\\python scripts\\paket_olustur.py             # dist\\OtoVideoAltyazi\\ (taşınabilir klasör)
-    .venv\\Scripts\\python scripts\\paket_olustur.py --kurulum   # + dist\\OtoVideoAltyazi-Kurulum-<sürüm>.exe
-    .venv\\Scripts\\python scripts\\paket_olustur.py --zip       # + dist\\OtoVideoAltyazi-<sürüm>.zip
+    .venv\\Scripts\\python scripts\\paket_olustur.py             # dist\\Altyazar\\ (taşınabilir klasör)
+    .venv\\Scripts\\python scripts\\paket_olustur.py --kurulum   # + dist\\Altyazar-Kurulum-<sürüm>.exe
+    .venv\\Scripts\\python scripts\\paket_olustur.py --zip       # + dist\\Altyazar-<sürüm>.zip
 
 Adımlar:
   1. Bu bilgisayardaki Python'u (sanal ortamın temel kurulumu) testler, tkinter, IDLE ve belgeler
-     olmadan dist\\OtoVideoAltyazi\\python\\ altına kopyalar; pip'i ensurepip ile (çevrimdışı) ekler.
+     olmadan dist\\Altyazar\\python\\ altına kopyalar; pip'i ensurepip ile (çevrimdışı) ekler.
   2. Uygulamayı tekerlek (wheel) olarak paketleyip bağımlılıklarıyla birlikte bu Python'a kurar
      (PyPI'den; pip önbelleği varsa oradan). GPU kütüphaneleri (~925 MB) varsayılan olarak eklenmez:
      uygulamada Araçlar → GPU desteğini kur ile sonradan indirilir (--gpu ile pakete eklenir).
   3. Hazırlık betiklerini, ffmpeg'i (bulunduğu yerden), simgeyi ve başlatıcıyı ekler.
   4. --kurulum ile Inno Setup 6 (ISCC.exe) kullanarak kurulum dosyası üretir (paket\\kurulum.iss).
 
-Kurulum dosyası kullanıcı klasörüne kurar (%LOCALAPPDATA%\\Programs\\OtoVideoAltyazi), yönetici izni istemez.
+Kurulum dosyası kullanıcı klasörüne kurar (%LOCALAPPDATA%\\Programs\\Altyazar), yönetici izni istemez.
 Ayarlar, modeller ve önbellek yine %APPDATA% / %LOCALAPPDATA%\\OtoVideoAltyazi altında kalır.
 """
 
@@ -29,7 +29,7 @@ import sys
 from pathlib import Path, PurePosixPath
 
 ROOT = Path(__file__).resolve().parents[1]
-APP_DIR_NAME = "OtoVideoAltyazi"
+APP_DIR_NAME = "Altyazar"
 MARKER = "OTOALTYAZI_PAKET.txt"  # yalnızca bu dosyayı içeren klasör silinip yeniden oluşturulur
 
 # Ana dizine kopyalanan hazırlık betikleri (uygulama bunları Araçlar menüsünden çalıştırır)
@@ -149,7 +149,7 @@ def copy_ffmpeg(src_dir: Path, dest: Path) -> None:
         "Lisans: GPL-3.0 (LICENSE.txt). Derleme: Gyan Doshi (https://www.gyan.dev/ffmpeg/builds/).\n"
         "Kaynak kod: https://ffmpeg.org/download.html ve derleme betikleri "
         "https://github.com/GyanD/codexffmpeg adresindedir.\n"
-        "OtoVideoAltyazı ffmpeg'i ayrı bir program olarak çalıştırır; ona bağlanmaz.\n",
+        "Altyazar ffmpeg'i ayrı bir program olarak çalıştırır; ona bağlanmaz.\n",
         encoding="utf-8",
     )
     say(f"ffmpeg eklendi: {version}")
@@ -169,7 +169,7 @@ def find_iscc() -> Path | None:
 def launcher_text() -> str:
     return (
         "@echo off\r\n"
-        "rem OtoVideoAltyazi'yi konsol penceresi olmadan baslatir (tasinabilir kullanim).\r\n"
+        "rem Altyazar'i konsol penceresi olmadan baslatir (tasinabilir kullanim).\r\n"
         'start "" "%~dp0python\\pythonw.exe" -s -m otoaltyazi %*\r\n'
     )
 
@@ -234,7 +234,7 @@ def main() -> int:
     for name in BUNDLED_SCRIPTS:
         shutil.copy2(ROOT / "scripts" / name, app / "scripts" / name)
     shutil.copy2(ROOT / "src" / "otoaltyazi" / "ui" / "simge.ico", app / "simge.ico")
-    (app / "OtoVideoAltyazi.bat").write_text(launcher_text(), encoding="ascii")
+    (app / "Altyazar.bat").write_text(launcher_text(), encoding="ascii")
     if not args.ffmpegsiz:
         ff = find_ffmpeg_dir(args.ffmpeg)
         if ff is None:

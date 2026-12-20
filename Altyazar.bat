@@ -1,5 +1,5 @@
 @echo off
-rem OtoVideoAltyazi'yi konsol penceresi olmadan başlatır.
+rem Altyazar'i konsol penceresi olmadan başlatır.
 cd /d "%~dp0"
 if not exist ".venv\Scripts\pythonw.exe" (
     echo Python ortami bulunamadi. README.md dosyasindaki kurulum adimlarini uygulayin.
