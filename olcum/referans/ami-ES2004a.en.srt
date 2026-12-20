@@ -1,0 +1,916 @@
+1
+00:00:10,990 --> 00:00:14,530
+Are we we're not allowed to dim the lights so people can see that a bit better?
+
+2
+00:00:17,880 --> 00:00:18,150
+Yeah.
+
+3
+00:00:18,870 --> 00:00:20,290
+Okay, that's fine.
+
+4
+00:00:22,370 --> 00:00:23,810
+Am I supposed to be standing up there?
+
+5
+00:00:25,150 --> 00:00:26,830
+So we've got both of these clipped on?
+
+6
+00:00:25,180 --> 00:00:25,600
+Okay.
+
+7
+00:00:29,120 --> 00:00:30,480
+She gonna answer me or not?
+
+8
+00:00:29,860 --> 00:00:31,980
+Yeah, I've got
+
+9
+00:00:31,300 --> 00:00:33,390
+Right, both of them, okay.
+
+10
+00:00:34,260 --> 00:00:34,720
+Yes.
+
+11
+00:00:42,630 --> 00:00:43,290
+God.
+
+12
+00:00:49,750 --> 00:00:53,180
+Jesus, it's gonna fall off.
+
+13
+00:01:03,810 --> 00:01:04,200
+Okay.
+
+14
+00:01:04,200 --> 00:01:06,330
+Yep, yep.
+
+15
+00:01:11,950 --> 00:01:12,060
+Okay.
+
+16
+00:01:20,490 --> 00:01:21,900
+Okay.
+
+17
+00:01:20,500 --> 00:01:21,660
+Tu tu tu tu
+
+18
+00:01:21,900 --> 00:01:23,820
+Hello everybody.
+
+19
+00:01:23,220 --> 00:01:24,030
+Hi, good morning.
+
+20
+00:01:24,510 --> 00:01:31,960
+I'm Sarah, the Project Manager and this is our first meeting, surprisingly enough.
+
+21
+00:01:31,960 --> 00:01:33,560
+Okay, this is our agenda,
+
+22
+00:01:35,680 --> 00:01:41,930
+we will do some stuff, get to know each other a bit better to feel more comfortable with each other.
+
+23
+00:01:42,470 --> 00:01:50,470
+then we'll go do tool training, talk about the project plan, discuss our own ideas and everything
+
+24
+00:01:52,030 --> 00:01:55,890
+and we've got twenty five minutes to do that, as far as I can understand.
+
+25
+00:01:57,620 --> 00:02:01,540
+Now, we're developing a remote control which you probably already know.
+
+26
+00:02:02,460 --> 00:02:22,830
+we want it to be original, something that's people haven't thought of, that's not out in the shops,, trendy, appealing to a wide market, but you know, not a hunk of metal, and user-friendly, grannies to kids, maybe even pooches should be able to use it.
+
+27
+00:02:22,830 --> 00:02:29,580
+Okay,, first is the functional design, this is where we all go off and do our individual work,
+
+28
+00:02:30,350 --> 00:02:39,400
+what needs need to be fulfilled by the product, what effects the product has to have and how it's actually going to do that.
+
+29
+00:02:39,730 --> 00:02:40,950
+conceptual design,
+
+30
+00:02:42,310 --> 00:02:47,800
+what we're thinking, how it's gonna go and then the detailed design, how we're actually gonna put it into practice and make it work.
+
+31
+00:02:48,790 --> 00:02:48,880
+'Kay.
+
+32
+00:02:50,380 --> 00:02:52,030
+Okay, right.
+
+33
+00:02:52,030 --> 00:03:04,100
+We're gonna practice with the pens and draw our favourite animal on the white board, I'll go first, and sum up the characteristics of that animal.
+
+34
+00:03:04,100 --> 00:03:05,800
+So
+
+35
+00:03:08,280 --> 00:03:08,430
+Oops.
+
+36
+00:03:08,830 --> 00:03:12,070
+Okay, I'll leave space for everyone else.
+
+37
+00:03:31,460 --> 00:03:31,970
+What's missing?
+
+38
+00:04:03,220 --> 00:04:04,330
+We're running out of blue.
+
+39
+00:04:06,930 --> 00:04:07,890
+Okay.
+
+40
+00:04:07,890 --> 00:04:10,600
+I'm not gonna ask you to guess, I'm going to tell you that's supposed to be a tiger.
+
+41
+00:04:14,530 --> 00:04:17,240
+And I see them as majestic,
+
+42
+00:04:15,910 --> 00:04:16,250
+Oh sorry.
+
+43
+00:04:19,890 --> 00:04:22,250
+and independent,
+
+44
+00:04:26,180 --> 00:04:26,970
+and
+
+45
+00:04:28,710 --> 00:04:29,060
+proud.
+
+46
+00:04:32,310 --> 00:04:35,420
+Now, who would like to go next?
+
+47
+00:04:35,090 --> 00:04:35,450
+Yeah, me.
+
+48
+00:04:35,420 --> 00:04:35,800
+'Kay.
+
+49
+00:04:39,180 --> 00:04:39,750
+Cat.
+
+50
+00:04:45,150 --> 00:04:46,610
+Where did this come from?
+
+51
+00:04:47,570 --> 00:04:49,660
+Is that your lapel then?
+
+52
+00:04:49,660 --> 00:04:50,100
+There you go.
+
+53
+00:04:50,030 --> 00:04:50,680
+yep.
+
+54
+00:04:50,680 --> 00:04:53,320
+Thank you.
+
+55
+00:04:54,050 --> 00:04:56,020
+maybe you can guess what I'm trying to make?
+
+56
+00:05:06,380 --> 00:05:07,200
+A kind of dog?
+
+57
+00:05:09,220 --> 00:05:10,080
+Yep.
+
+58
+00:05:13,470 --> 00:05:19,150
+It's actually sitting, so it's sitting, it's not standing.
+
+59
+00:05:15,850 --> 00:05:16,300
+Sorry?
+
+60
+00:05:16,650 --> 00:05:17,400
+It's sitting down.
+
+61
+00:05:19,150 --> 00:05:21,860
+Okay, I see it as one thing it's very supportive.
+
+62
+00:05:24,130 --> 00:05:31,360
+It's your best friend and your you can talk to a dog, it can be your best friend, it doesn't discriminate between you, based on what you are.
+
+63
+00:05:31,360 --> 00:05:40,960
+Second it's loyal and third thing it's got intuition.
+
+64
+00:05:40,960 --> 00:05:51,060
+dogs can som sometimes can make out between a thief and a person so basically these are the three unique features I think belong to a dog.
+
+65
+00:05:50,010 --> 00:05:51,090
+Okay, thank you.
+
+66
+00:05:51,060 --> 00:05:51,470
+Thank you.
+
+67
+00:05:53,480 --> 00:05:55,550
+Yeah I'll have a go.
+
+68
+00:05:54,110 --> 00:05:54,820
+Okay.
+
+69
+00:05:56,330 --> 00:05:56,900
+Sorry.
+
+70
+00:05:56,510 --> 00:06:02,140
+Please, please leave me a space at the bottom, I'm little, you can get to the top, with standing on a chair.
+
+71
+00:05:56,980 --> 00:05:57,370
+Thanks.
+
+72
+00:05:59,110 --> 00:06:01,740
+Alright, okay.
+
+73
+00:06:01,740 --> 00:06:07,650
+Well since you guys have chosen the ones I wanted to do, I'll have to have to go for something a bit random.
+
+74
+00:06:04,810 --> 00:06:06,010
+Okay.
+
+75
+00:06:05,930 --> 00:06:07,840
+Does it look like a dog actually?
+
+76
+00:06:11,430 --> 00:06:15,290
+And also, my drawing skill isn't that great so, yeah.
+
+77
+00:06:13,840 --> 00:06:16,480
+Well, as you can see, the quality of the work today is
+
+78
+00:06:16,800 --> 00:06:18,940
+I think it's outstandingly good.
+
+79
+00:06:19,600 --> 00:06:24,480
+Okay, now I'm gonna have to change what is was originally gonna be because that looks like a beak now, so.
+
+80
+00:06:31,130 --> 00:06:31,740
+Crocodile?
+
+81
+00:06:33,990 --> 00:06:34,920
+Gonna be a bird.
+
+82
+00:06:34,380 --> 00:06:37,950
+Yeah, it can be a crocodile, it can be a crocodile.
+
+83
+00:06:36,310 --> 00:06:39,800
+Is it gonna be it's gonna be a bird.
+
+84
+00:06:37,950 --> 00:06:46,270
+Well it was it was an at first firstly it was an attempt at a T_ Rex and then it sort of changed into a pelican but it can be a crocodile now actually.
+
+85
+00:06:43,240 --> 00:06:43,350
+O
+
+86
+00:07:00,110 --> 00:07:00,950
+That's lovely.
+
+87
+00:07:01,200 --> 00:07:05,970
+Yeah and I'll have to think on the spot of things that it is.
+
+88
+00:07:01,440 --> 00:07:02,260
+Beauti that's
+
+89
+00:07:09,020 --> 00:07:10,220
+scary,
+
+90
+00:07:12,750 --> 00:07:14,370
+strong,
+
+91
+00:07:18,740 --> 00:07:21,990
+yeah that's about it I think.
+
+92
+00:07:19,850 --> 00:07:21,770
+Okay it's fine.
+
+93
+00:07:21,590 --> 00:07:22,120
+Okay.
+
+94
+00:07:23,340 --> 00:07:27,950
+I'm very impressed with your artistic skills, mine's are dreadful.
+
+95
+00:07:27,950 --> 00:07:30,850
+Oops this is now coming apart, let me just put the top in.
+
+96
+00:07:30,450 --> 00:07:31,690
+Wo.
+
+97
+00:07:34,000 --> 00:07:36,940
+I hope that clicks in, I'll just I'll hold it on, okay.
+
+98
+00:07:37,970 --> 00:07:40,570
+Oops, oh dear, what happened there?
+
+99
+00:07:41,090 --> 00:07:42,160
+Technical help.
+
+100
+00:07:45,380 --> 00:07:48,510
+Hopefully that'll stay on, two-handed version.
+
+101
+00:07:47,940 --> 00:07:48,700
+Okay.
+
+102
+00:07:48,510 --> 00:07:49,580
+Okay,
+
+103
+00:07:54,410 --> 00:07:58,110
+Again this is off the top of my head, I was gonna do a big cat too,.
+
+104
+00:08:01,260 --> 00:08:04,680
+Oh dear, it doesn't look what like what I want it to be.
+
+105
+00:08:04,480 --> 00:08:04,720
+S
+
+106
+00:08:08,770 --> 00:08:11,410
+It's not a vampire bat honestly.
+
+107
+00:08:09,880 --> 00:08:11,340
+Okay, yeah.
+
+108
+00:08:13,230 --> 00:08:17,780
+and somewhere there's a body behind.
+
+109
+00:08:17,400 --> 00:08:19,980
+Okay, some sort of bird.
+
+110
+00:08:17,780 --> 00:08:28,090
+That's my dreadful that's the worst yet, that's it's meant to be an eagle you can tell it's a flying animal could have been a seagull, I never thought of a seagull.
+
+111
+00:08:21,190 --> 00:08:24,660
+A seagu right, not a seagull.
+
+112
+00:08:21,760 --> 00:08:23,220
+Ah eagle, right okay.
+
+113
+00:08:21,780 --> 00:08:22,670
+Eagle, okay.
+
+114
+00:08:28,090 --> 00:08:31,490
+An eagle, again I'm thinking on my feet goodness.
+
+115
+00:08:31,490 --> 00:08:36,120
+I suppose they're all so independent, I'd put that one down again.
+
+116
+00:08:36,120 --> 00:08:37,900
+Da dum.
+
+117
+00:08:39,870 --> 00:08:40,950
+They're good at golf.
+
+118
+00:08:40,280 --> 00:08:44,930
+Indepen independent, right, did you say they're good at golf?
+
+119
+00:08:44,310 --> 00:08:48,630
+Yeah, no yeah, an eagle.
+
+120
+00:08:44,930 --> 00:08:46,240
+Are they?
+
+121
+00:08:45,500 --> 00:08:45,960
+Eagle.
+
+122
+00:08:46,240 --> 00:08:46,910
+Oh.
+
+123
+00:08:46,910 --> 00:08:49,200
+Oh right, okay, I'm not good at golf.
+
+124
+00:08:49,200 --> 00:08:56,600
+I'd say they're quite free-spirited, flying around everywhere, doing their own thing.
+
+125
+00:09:01,430 --> 00:09:01,940
+And,
+
+126
+00:09:03,750 --> 00:09:07,150
+birds of prey aren't they, oh dear, intrepid.
+
+127
+00:09:07,150 --> 00:09:09,530
+I'll put that, intrepid.
+
+128
+00:09:13,660 --> 00:09:16,770
+There we go, hope that pen's gonna be okay.
+
+129
+00:09:14,480 --> 00:09:15,150
+That's lovely.
+
+130
+00:09:18,670 --> 00:09:19,330
+Whoops.
+
+131
+00:09:21,110 --> 00:09:21,600
+Okay.
+
+132
+00:09:23,120 --> 00:09:25,460
+That was fun, right.
+
+133
+00:09:26,070 --> 00:09:34,640
+finance-wise, we've got a selling price at twenty five Euros, which I don't actually know what that is in Pounds, at all.
+
+134
+00:09:34,640 --> 00:09:35,320
+Any ideas?
+
+135
+00:09:35,110 --> 00:09:37,660
+It's about, yeah.
+
+136
+00:09:36,510 --> 00:09:37,210
+Seventeen.
+
+137
+00:09:36,760 --> 00:09:38,710
+One point four or something like that.
+
+138
+00:09:38,710 --> 00:09:41,500
+One point four Euro would make a Pound or something like that.
+
+139
+00:09:40,850 --> 00:09:47,570
+Yeah, yeah, something like that, so that yeah about seventeen, seventeen Pounds, something like that.
+
+140
+00:09:42,600 --> 00:09:42,920
+Yeah.
+
+141
+00:09:43,850 --> 00:09:45,120
+D fifteen?
+
+142
+00:09:44,880 --> 00:09:45,970
+Seventeen Pounds.
+
+143
+00:09:45,120 --> 00:09:46,380
+Seventeen.
+
+144
+00:09:46,380 --> 00:09:47,980
+Okay, that's expensive.
+
+145
+00:09:48,370 --> 00:09:49,550
+Should we be making notes of this?
+
+146
+00:09:49,550 --> 00:09:51,740
+We can just refer to this later can't we?
+
+147
+00:09:50,860 --> 00:09:51,190
+But
+
+148
+00:09:50,980 --> 00:09:55,930
+I think so, I think so, I'll be able to pull it up, or I could put it in the shared folder or something.
+
+149
+00:09:51,740 --> 00:09:52,280
+Yeah, okay.
+
+150
+00:09:53,810 --> 00:09:54,270
+Okay.
+
+151
+00:09:54,190 --> 00:10:03,210
+Havi having said that though, if you wanna get one of those the the ones on the market at the moment they're s they're about twenty pounds anyway.
+
+152
+00:10:03,210 --> 00:10:08,090
+So, it'd still be yeah, we had to buy one.
+
+153
+00:10:03,510 --> 00:10:04,220
+Right.
+
+154
+00:10:03,880 --> 00:10:04,220
+Really?
+
+155
+00:10:05,840 --> 00:10:06,020
+So
+
+156
+00:10:08,090 --> 00:10:13,930
+so I suppose later it depends if we want to undercut the price, we d or or is it going to make our product look a cheapie-cheapie option?
+
+157
+00:10:08,130 --> 00:10:08,980
+I think
+
+158
+00:10:13,510 --> 00:10:17,820
+Yeah, production cost's at twelve fifty, so
+
+159
+00:10:17,540 --> 00:10:19,590
+Okay, pretty huge margin.
+
+160
+00:10:19,130 --> 00:10:24,260
+half of the selling price is taken up by building it.
+
+161
+00:10:21,460 --> 00:10:22,160
+Yeah.
+
+162
+00:10:25,440 --> 00:10:29,180
+and profit aim is fifty million Euros, which is
+
+163
+00:10:30,370 --> 00:10:31,200
+In our first year?
+
+164
+00:10:31,290 --> 00:10:36,430
+Yi yes, yeah, I presume so.
+
+165
+00:10:36,390 --> 00:10:37,000
+So then.
+
+166
+00:10:38,100 --> 00:10:51,110
+You've got market range international and you did say earlier it's got to be a accessible and usable by sort of all age groups just t we're not focusing on business market, any particular thing, it's everyone user-friendly to everyone.
+
+167
+00:10:49,130 --> 00:10:50,290
+No, yeah.
+
+168
+00:10:51,110 --> 00:10:51,490
+Okay.
+
+169
+00:10:53,410 --> 00:10:55,400
+Big target group.
+
+170
+00:10:53,570 --> 00:11:09,700
+So yes, yes, I don't think we have to I don't think it's a case of worrying about different languages and things like that, making that a key point, just that it's going to be in the international market like Australia, America, things like that.
+
+171
+00:11:01,850 --> 00:11:02,200
+No.
+
+172
+00:11:09,700 --> 00:11:10,240
+Okay.
+
+173
+00:11:15,200 --> 00:11:18,290
+What are your experiences with remote controls?
+
+174
+00:11:18,290 --> 00:11:20,510
+I mean I've got we got
+
+175
+00:11:21,980 --> 00:11:39,390
+we had three videos, a T_V_ and a sort of amp thing all set up so we got one of the universal remote controls, that you programme each of your things into, but that kept losing the signals so we'd have to re-programme it every now and again.
+
+176
+00:11:28,130 --> 00:11:28,440
+Yeah.
+
+177
+00:11:31,120 --> 00:11:31,890
+Alright.
+
+178
+00:11:31,230 --> 00:11:32,130
+Yeah.
+
+179
+00:11:31,490 --> 00:11:32,220
+Yeah, that c
+
+180
+00:11:39,390 --> 00:11:44,720
+I think it was quite a cheapie as well, so that might have had something to do with it, but that was quite good, the fact that you could
+
+181
+00:11:41,100 --> 00:11:41,420
+Yeah.
+
+182
+00:11:45,180 --> 00:11:46,720
+Use all the ones at the same time.
+
+183
+00:11:45,960 --> 00:11:48,910
+You didn't have six remote controls sitting in front of you.
+
+184
+00:11:48,070 --> 00:11:48,550
+Right.
+
+185
+00:11:48,610 --> 00:11:50,930
+Okay, you wanna integrate everything into one like
+
+186
+00:11:51,240 --> 00:11:53,240
+Yeah,'cause you
+
+187
+00:11:52,330 --> 00:11:52,720
+Okay.
+
+188
+00:11:52,920 --> 00:12:02,440
+My experience has only been being given the remote control with the object I buy, not doing any tampering with it and programming, using it to programme T_V_ and videos and things.
+
+189
+00:12:02,440 --> 00:12:16,050
+But basically on, off, volume up and down, channel one, two, th that basic functions, I don't think I could go any further with it than that, so, I suppose it's got to be something usable by someone like me as well.
+
+190
+00:12:14,980 --> 00:12:31,760
+Yeah, the main that's the main stuff anyway, I mean and you don't want to I hate I hate looking at a control and seeing a million tiny little buttons with tiny little words saying what they all do and just sitting there searching for the teletext button or something like that.
+
+191
+00:12:27,660 --> 00:12:27,950
+Yeah.
+
+192
+00:12:30,810 --> 00:12:35,290
+And symbols that you don't necessarily understand, symbols you're meant to understand that you don't.
+
+193
+00:12:32,590 --> 00:12:32,950
+Yeah.
+
+194
+00:12:35,180 --> 00:12:38,060
+So simplification of symbols you could think of.
+
+195
+00:12:37,430 --> 00:12:52,830
+When they're when you've got the main things on the front of it and a section opens up or something to the other functions where you can do sound or options kind of recording, things like that inside it.
+
+196
+00:12:48,520 --> 00:12:48,980
+Oh yeah.
+
+197
+00:12:52,830 --> 00:12:59,350
+'Cause it doesn't make when you pick it up it doesn't make it really complicated to look at, it's obvious what you're doing,.
+
+198
+00:12:59,780 --> 00:13:14,480
+Actually that just raises a point, I wonder what our design people think, but you know on a mobile phone, you can press a key and it gives you a menu, it's got a menu display, I wonder if incorporating that into the design of a remote control might be useful, so you've got a little L_C_D_ display.
+
+199
+00:13:07,080 --> 00:13:07,740
+Menu, alright.
+
+200
+00:13:12,170 --> 00:13:12,620
+Yeah.
+
+201
+00:13:14,460 --> 00:13:26,030
+Right, I was thinking on the same lines you, instead of having too many b buttons and make it complicated for the user, may h maybe have an L_C_D_ di display or something like that, like a mobile, yeah and with menus.
+
+202
+00:13:23,800 --> 00:13:25,920
+With menus, yeah, yeah.
+
+203
+00:13:26,030 --> 00:13:32,030
+And if it's s somewhat similar to what you have on mobile phone, people might find it easier to browse and navigate also maybe.
+
+204
+00:13:31,150 --> 00:13:31,490
+Yeah.
+
+205
+00:13:32,350 --> 00:13:33,650
+What about the older generation?
+
+206
+00:13:33,650 --> 00:13:35,090
+What about granny and grandads?
+
+207
+00:13:36,270 --> 00:13:38,960
+You mean to save it lesser number.
+
+208
+00:13:37,720 --> 00:13:43,630
+my grandad can answer his mobile phone, but he couldn't even dream of texting or something like that.
+
+209
+00:13:39,960 --> 00:13:40,260
+Yeah.
+
+210
+00:13:43,790 --> 00:13:47,970
+Can he programme his remote control or is it basic with that too?
+
+211
+00:13:46,060 --> 00:13:46,350
+Right.
+
+212
+00:13:48,120 --> 00:13:51,440
+I don't think they tape things, I don't think they use,
+
+213
+00:13:49,370 --> 00:13:54,050
+Yeah, my grandad's actually better than me at using teletext, so.
+
+214
+00:13:50,050 --> 00:13:50,600
+Right.
+
+215
+00:13:53,260 --> 00:13:53,800
+Right.
+
+216
+00:13:54,640 --> 00:14:04,640
+So that's a problem regardless of of any design modifications you you come up with, that's gonna be a problem anyway with the older generation perhaps, and that's another issue how we tackle that.
+
+217
+00:13:58,640 --> 00:13:59,000
+Yeah.
+
+218
+00:14:01,310 --> 00:14:03,240
+yeah, the age gap.
+
+219
+00:14:03,730 --> 00:14:09,580
+Yeah, what it just needs to be as long as it's sort of self-intuitive and you can can work out
+
+220
+00:14:10,980 --> 00:14:21,940
+what everything's doing,'cause I mean, menus on sort of new phones now they've sort of got all these pictures and stuff which makes it fairly obvious what you're trying to do.
+
+221
+00:14:24,300 --> 00:14:31,740
+I don't know, I d I don't like the, you know the new phones that have kind of got a Windows-based running system.
+
+222
+00:14:24,430 --> 00:14:25,770
+But I don't know how
+
+223
+00:14:30,180 --> 00:14:30,690
+Oh yeah.
+
+224
+00:14:32,950 --> 00:14:43,240
+I find it really confusing, I kept getting lost in the phone, I di I've not got a new one but my friend got a new one and I was trying to do things with it and I just kept getting lost, but
+
+225
+00:14:38,360 --> 00:14:38,800
+Right.
+
+226
+00:14:44,380 --> 00:14:45,170
+that's just me.
+
+227
+00:14:45,180 --> 00:14:59,310
+Yeah, I don't I don't know how for twenty fi, or twelve Euros fifty how much of a excellent screen you could get, you'd you'd have to sort of keep it down to a black and white L_C_D_ thing anyway, I'd assume.
+
+228
+00:14:53,630 --> 00:14:54,310
+Yeah.
+
+229
+00:14:58,710 --> 00:15:00,070
+Is it possible that that for
+

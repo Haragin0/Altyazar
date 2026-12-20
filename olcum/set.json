@@ -1,0 +1,238 @@
+{
+  "items": [
+    {
+      "id": "fleurs-en-1",
+      "media": "medya/fleurs-en-1.wav",
+      "language": "en",
+      "reference": "referans/fleurs-en-1.en.srt",
+      "translations": {
+        "tr": "referans/fleurs-en-1.tr.srt"
+      },
+      "source": "FLEURS test (CC-BY 4.0), 20 cümle, id 1660–1681"
+    },
+    {
+      "id": "fleurs-en-2",
+      "media": "medya/fleurs-en-2.wav",
+      "language": "en",
+      "reference": "referans/fleurs-en-2.en.srt",
+      "translations": {
+        "tr": "referans/fleurs-en-2.tr.srt"
+      },
+      "source": "FLEURS test (CC-BY 4.0), 20 cümle, id 1775–1798"
+    },
+    {
+      "id": "fleurs-en-3",
+      "media": "medya/fleurs-en-3.wav",
+      "language": "en",
+      "reference": "referans/fleurs-en-3.en.srt",
+      "translations": {
+        "tr": "referans/fleurs-en-3.tr.srt"
+      },
+      "source": "FLEURS test (CC-BY 4.0), 20 cümle, id 1893–1914"
+    },
+    {
+      "id": "fleurs-tr-1",
+      "media": "medya/fleurs-tr-1.wav",
+      "language": "tr",
+      "reference": "referans/fleurs-tr-1.tr.srt",
+      "translations": {
+        "en": "referans/fleurs-tr-1.en.srt"
+      },
+      "source": "FLEURS test (CC-BY 4.0), 20 cümle, id 1660–1681"
+    },
+    {
+      "id": "fleurs-tr-2",
+      "media": "medya/fleurs-tr-2.wav",
+      "language": "tr",
+      "reference": "referans/fleurs-tr-2.tr.srt",
+      "translations": {
+        "en": "referans/fleurs-tr-2.en.srt"
+      },
+      "source": "FLEURS test (CC-BY 4.0), 20 cümle, id 1775–1798"
+    },
+    {
+      "id": "fleurs-tr-3",
+      "media": "medya/fleurs-tr-3.wav",
+      "language": "tr",
+      "reference": "referans/fleurs-tr-3.tr.srt",
+      "translations": {
+        "en": "referans/fleurs-tr-3.en.srt"
+      },
+      "source": "FLEURS test (CC-BY 4.0), 20 cümle, id 1893–1914"
+    },
+    {
+      "id": "fleurs-ja-1",
+      "media": "medya/fleurs-ja-1.wav",
+      "language": "ja",
+      "reference": "referans/fleurs-ja-1.ja.srt",
+      "translations": {
+        "en": "referans/fleurs-ja-1.en.srt",
+        "tr": "referans/fleurs-ja-1.tr.srt"
+      },
+      "source": "FLEURS test (CC-BY 4.0), 20 cümle, id 1661–1685"
+    },
+    {
+      "id": "fleurs-ja-2",
+      "media": "medya/fleurs-ja-2.wav",
+      "language": "ja",
+      "reference": "referans/fleurs-ja-2.ja.srt",
+      "translations": {
+        "en": "referans/fleurs-ja-2.en.srt",
+        "tr": "referans/fleurs-ja-2.tr.srt"
+      },
+      "source": "FLEURS test (CC-BY 4.0), 20 cümle, id 1779–1803"
+    },
+    {
+      "id": "fleurs-ja-3",
+      "media": "medya/fleurs-ja-3.wav",
+      "language": "ja",
+      "reference": "referans/fleurs-ja-3.ja.srt",
+      "translations": {
+        "en": "referans/fleurs-ja-3.en.srt",
+        "tr": "referans/fleurs-ja-3.tr.srt"
+      },
+      "source": "FLEURS test (CC-BY 4.0), 20 cümle, id 1895–1916"
+    },
+    {
+      "id": "ami-ES2004a",
+      "media": "medya/ami-ES2004a.wav",
+      "language": "en",
+      "reference": "referans/ami-ES2004a.en.srt",
+      "translations": {},
+      "source": "AMI ES2004a Mix-Headset, ilk 15 dk (CC BY 4.0), elle yazım 1.6.2"
+    },
+    {
+      "id": "ami-IS1009a",
+      "media": "medya/ami-IS1009a.wav",
+      "language": "en",
+      "reference": "referans/ami-IS1009a.en.srt",
+      "translations": {},
+      "source": "AMI IS1009a Mix-Headset, ilk 15 dk (CC BY 4.0), elle yazım 1.6.2"
+    },
+    {
+      "id": "ami-TS3003a",
+      "media": "medya/ami-TS3003a.wav",
+      "language": "en",
+      "reference": "referans/ami-TS3003a.en.srt",
+      "translations": {},
+      "source": "AMI TS3003a Mix-Headset, ilk 15 dk (CC BY 4.0), elle yazım 1.6.2"
+    },
+    {
+      "id": "fleurs-de-1",
+      "media": "medya/fleurs-de-1.wav",
+      "language": "de",
+      "reference": "referans/fleurs-de-1.de.srt",
+      "translations": {
+        "en": "referans/fleurs-de-1.en.srt",
+        "tr": "referans/fleurs-de-1.tr.srt",
+        "fr": "referans/fleurs-de-1.fr.srt",
+        "zh": "referans/fleurs-de-1.zh.srt"
+      },
+      "source": "FLEURS test (CC-BY 4.0), 20 cümle, id 1660–1684"
+    },
+    {
+      "id": "fleurs-de-2",
+      "media": "medya/fleurs-de-2.wav",
+      "language": "de",
+      "reference": "referans/fleurs-de-2.de.srt",
+      "translations": {
+        "en": "referans/fleurs-de-2.en.srt",
+        "tr": "referans/fleurs-de-2.tr.srt",
+        "fr": "referans/fleurs-de-2.fr.srt",
+        "zh": "referans/fleurs-de-2.zh.srt"
+      },
+      "source": "FLEURS test (CC-BY 4.0), 20 cümle, id 1774–1797"
+    },
+    {
+      "id": "fleurs-de-3",
+      "media": "medya/fleurs-de-3.wav",
+      "language": "de",
+      "reference": "referans/fleurs-de-3.de.srt",
+      "translations": {
+        "en": "referans/fleurs-de-3.en.srt",
+        "tr": "referans/fleurs-de-3.tr.srt",
+        "fr": "referans/fleurs-de-3.fr.srt",
+        "zh": "referans/fleurs-de-3.zh.srt"
+      },
+      "source": "FLEURS test (CC-BY 4.0), 20 cümle, id 1894–1917"
+    },
+    {
+      "id": "fleurs-fr-1",
+      "media": "medya/fleurs-fr-1.wav",
+      "language": "fr",
+      "reference": "referans/fleurs-fr-1.fr.srt",
+      "translations": {
+        "en": "referans/fleurs-fr-1.en.srt",
+        "tr": "referans/fleurs-fr-1.tr.srt",
+        "de": "referans/fleurs-fr-1.de.srt",
+        "zh": "referans/fleurs-fr-1.zh.srt"
+      },
+      "source": "FLEURS test (CC-BY 4.0), 20 cümle, id 1660–1684"
+    },
+    {
+      "id": "fleurs-fr-2",
+      "media": "medya/fleurs-fr-2.wav",
+      "language": "fr",
+      "reference": "referans/fleurs-fr-2.fr.srt",
+      "translations": {
+        "en": "referans/fleurs-fr-2.en.srt",
+        "tr": "referans/fleurs-fr-2.tr.srt",
+        "de": "referans/fleurs-fr-2.de.srt",
+        "zh": "referans/fleurs-fr-2.zh.srt"
+      },
+      "source": "FLEURS test (CC-BY 4.0), 20 cümle, id 1774–1797"
+    },
+    {
+      "id": "fleurs-fr-3",
+      "media": "medya/fleurs-fr-3.wav",
+      "language": "fr",
+      "reference": "referans/fleurs-fr-3.fr.srt",
+      "translations": {
+        "en": "referans/fleurs-fr-3.en.srt",
+        "tr": "referans/fleurs-fr-3.tr.srt",
+        "de": "referans/fleurs-fr-3.de.srt",
+        "zh": "referans/fleurs-fr-3.zh.srt"
+      },
+      "source": "FLEURS test (CC-BY 4.0), 20 cümle, id 1894–1917"
+    },
+    {
+      "id": "fleurs-zh-1",
+      "media": "medya/fleurs-zh-1.wav",
+      "language": "zh",
+      "reference": "referans/fleurs-zh-1.zh.srt",
+      "translations": {
+        "en": "referans/fleurs-zh-1.en.srt",
+        "tr": "referans/fleurs-zh-1.tr.srt",
+        "de": "referans/fleurs-zh-1.de.srt",
+        "fr": "referans/fleurs-zh-1.fr.srt"
+      },
+      "source": "FLEURS test (CC-BY 4.0), 20 cümle, id 1660–1684"
+    },
+    {
+      "id": "fleurs-zh-2",
+      "media": "medya/fleurs-zh-2.wav",
+      "language": "zh",
+      "reference": "referans/fleurs-zh-2.zh.srt",
+      "translations": {
+        "en": "referans/fleurs-zh-2.en.srt",
+        "tr": "referans/fleurs-zh-2.tr.srt",
+        "de": "referans/fleurs-zh-2.de.srt",
+        "fr": "referans/fleurs-zh-2.fr.srt"
+      },
+      "source": "FLEURS test (CC-BY 4.0), 20 cümle, id 1774–1797"
+    },
+    {
+      "id": "fleurs-zh-3",
+      "media": "medya/fleurs-zh-3.wav",
+      "language": "zh",
+      "reference": "referans/fleurs-zh-3.zh.srt",
+      "translations": {
+        "en": "referans/fleurs-zh-3.en.srt",
+        "tr": "referans/fleurs-zh-3.tr.srt",
+        "de": "referans/fleurs-zh-3.de.srt",
+        "fr": "referans/fleurs-zh-3.fr.srt"
+      },
+      "source": "FLEURS test (CC-BY 4.0), 20 cümle, id 1894–1917"
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+ "label": "large-v3 · toplu (hizalamasız)",
+ "time": "2026-12-10T00:02:31",
+ "version": "0.1.0",
+ "config": {
+  "whisper_model": "large-v3",
+  "batched": true,
+  "batch_size": 8,
+  "snap_to_speech": false,
+  "device": "cuda",
+  "engine": "nllb",
+  "translation_model": "nllb-200-distilled-1.3B",
+  "hotwords": ""
+ },
+ "load_seconds": 5.1,
+ "items": [
+  {
+   "id": "fleurs-en-1",
+   "language": "en",
+   "source": "FLEURS test (CC-BY 4.0), 20 cümle, id 1660–1681",
+   "duration": 194.84,
+   "asr_seconds": 4.64,
+   "cues": 44,
+   "asr": {
+    "wer": 0.0331,
+    "cer": 0.0142,
+    "ref_words": 423,
+    "substitutions": 12,
+    "deletions": 2,
+    "insertions": 0,
+    "onset_median_ms": 486,
+    "onset_bias_ms": -413,
+    "onset_within_300ms": 0.1,
+    "onset_count": 20,
+    "end_median_ms": 705,
+    "end_bias_ms": -763,
+    "end_within_300ms": 0.1,
+    "end_count": 20
+   },
+   "mt": {
+    "tr": {
+     "chrf": 63.88,
+     "chrf_ref": 64.99
+    }
+   }
+  },
+  {
+   "id": "fleurs-en-2",
+   "language": "en",
+   "source": "FLEURS test (CC-BY 4.0), 20 cümle, id 1775–1798",
+   "duration": 220.62,
+   "asr_seconds": 5.24,
+   "cues": 49,
+   "asr": {
+    "wer": 0.0255,
+    "cer": 0.0093,
+    "ref_words": 431,
+    "substitutions": 9,
+    "deletions": 1,
+    "insertions": 1,
+    "onset_median_ms": 532,
+    "onset_bias_ms": -1070,
+    "onset_within_300ms": 0.158,
+    "onset_count": 19,
+    "end_median_ms": 612,
+    "end_bias_ms": -757,
+    "end_within_300ms": 0.158,
+    "end_count": 19
+   },
+   "mt": {
+    "tr": {
+     "chrf": 66.16,
+     "chrf_ref": 68.64
+    }
+   }
+  },
+  {
+   "id": "fleurs-en-3",
+   "language": "en",
+   "source": "FLEURS test (CC-BY 4.0), 20 cümle, id 1893–1914",
+   "duration": 195.84,
+   "asr_seconds": 4.34,
+   "cues": 41,
+   "asr": {
+    "wer": 0.045,
+    "cer": 0.0226,
+    "ref_words": 400,
+    "substitutions": 14,
+    "deletions": 3,
+    "insertions": 1,
+    "onset_median_ms": 459,
+    "onset_bias_ms": -792,
+    "onset_within_300ms": 0.111,
+    "onset_count": 18,
+    "end_median_ms": 690,
+    "end_bias_ms": -765,
+    "end_within_300ms": 0.053,
+    "end_count": 19
+   },
+   "mt": {
+    "tr": {
+     "chrf": 59.66,
+     "chrf_ref": 65.29
+    }
+   }
+  },
+  {
+   "id": "fleurs-tr-1",
+   "language": "tr",
+   "source": "FLEURS test (CC-BY 4.0), 20 cümle, id 1660–1681",
+   "duration": 286.38,
+   "asr_seconds": 6.67,
+   "cues": 51,
+   "asr": {
+    "wer": 0.0429,
+    "cer": 0.0145,
+    "ref_words": 350,
+    "substitutions": 11,
+    "deletions": 2,
+    "insertions": 2,
+    "onset_median_ms": 422,
+    "onset_bias_ms": -473,
+    "onset_within_300ms": 0.053,
+    "onset_count": 19,
+    "end_median_ms": 300,
+    "end_bias_ms": -344,
+    "end_within_300ms": 0.526,
+    "end_count": 19
+   },
+   "mt": {
+    "en": {
+     "chrf": 65.21,
+     "chrf_ref": 68.62
+    }
+   }
+  },
+  {
+   "id": "fleurs-tr-2",
+   "language": "tr",
+   "source": "FLEURS test (CC-BY 4.0), 20 cümle, id 1775–1798",
+   "duration": 271.62,
+   "asr_seconds": 6.93,
+   "cues": 50,
+   "asr": {
+    "wer": 0.0325,
+    "cer": 0.0067,
+    "ref_words": 369,
+    "substitutions": 10,
+    "deletions": 1,
+    "insertions": 1,
+    "onset_median_ms": 480,
+    "onset_bias_ms": -744,
+    "onset_within_300ms": 0.111,
+    "onset_count": 18,
+    "end_median_ms": 261,
+    "end_bias_ms": -386,
+    "end_within_300ms": 0.6,
+    "end_count": 20
+   },
+   "mt": {
+    "en": {
+     "chrf": 68.31,
+     "chrf_ref": 71.37
+    }
+   }
+  },
+  {
+   "id": "fleurs-tr-3",
+   "language": "tr",
+   "source": "FLEURS test (CC-BY 4.0), 20 cümle, id 1893–1914",
+   "duration": 228.72,
+   "asr_seconds": 6.14,
+   "cues": 45,
+   "asr": {
+    "wer": 0.0455,
+    "cer": 0.0157,
+    "ref_words": 308,
+    "substitutions": 13,
+    "deletions": 0,
+    "insertions": 1,
+    "onset_median_ms": 544,
+    "onset_bias_ms": -910,
+    "onset_within_300ms": 0.0,
+    "onset_count": 18,
+    "end_median_ms": 338,
+    "end_bias_ms": -590,
+    "end_within_300ms": 0.368,
+    "end_count": 19
+   },
+   "mt": {
+    "en": {
+     "chrf": 68.68,
+     "chrf_ref": 72.16
+    }
+   }
+  }
+ ],
+ "summary": {
+  "asr": {
+   "en": {
+    "wer": 0.0343,
+    "cer": 0.015,
+    "ref_words": 1254,
+    "substitutions": 35,
+    "deletions": 6,
+    "insertions": 2,
+    "onset_median_ms": 484,
+    "onset_bias_ms": -752,
+    "onset_within_300ms": 0.123,
+    "onset_count": 57,
+    "end_median_ms": 656,
+    "end_bias_ms": -762,
+    "end_within_300ms": 0.103,
+    "end_count": 58,
+    "duration": 611.3,
+    "seconds": 14.2,
+    "speed": 43.0
+   },
+   "tr": {
+    "wer": 0.0399,
+    "cer": 0.012,
+    "ref_words": 1027,
+    "substitutions": 34,
+    "deletions": 3,
+    "insertions": 4,
+    "onset_median_ms": 506,
+    "onset_bias_ms": -705,
+    "onset_within_300ms": 0.055,
+    "onset_count": 55,
+    "end_median_ms": 303,
+    "end_bias_ms": -439,
+    "end_within_300ms": 0.5,
+    "end_count": 58,
+    "duration": 786.7,
+    "seconds": 19.7,
+    "speed": 39.8
+   }
+  },
+  "mt": {
+   "en-tr": {
+    "chrf": 63.48,
+    "seconds": 4.3,
+    "chrf_ref": 66.41
+   },
+   "tr-en": {
+    "chrf": 67.4,
+    "seconds": 4.7,
+    "chrf_ref": 70.71
+   }
+  }
+ }
+}

@@ -1,0 +1,204 @@
+{
+ "label": "FLEURS ja · anime-whisper-ct2 · 8 sn",
+ "time": "2026-12-12T01:37:30",
+ "version": "0.1.0",
+ "config": {
+  "whisper_model": "models/whisper-yerel/anime-whisper-ct2",
+  "batched": true,
+  "batch_size": 8,
+  "chunk_length": 8,
+  "repair_gaps": true,
+  "snap_to_speech": true,
+  "level_quiet_speech": true,
+  "phrase_breaks": true,
+  "device": "cuda",
+  "engine": "",
+  "translation_model": "",
+  "hotwords": "",
+  "cache": false
+ },
+ "load_seconds": 2.0,
+ "items": [
+  {
+   "id": "fleurs-ja-1",
+   "language": "ja",
+   "source": "FLEURS test (CC-BY 4.0), 20 cümle, id 1661–1685",
+   "duration": 284.88,
+   "asr_seconds": 10.14,
+   "cues": 49,
+   "asr": {
+    "wer": 0.0855,
+    "cer": 0.0855,
+    "ref_words": 1018,
+    "substitutions": 59,
+    "deletions": 13,
+    "insertions": 15,
+    "onset_median_ms": 34,
+    "onset_bias_ms": -16,
+    "onset_within_300ms": 1.0,
+    "onset_count": 16,
+    "end_median_ms": 60,
+    "end_bias_ms": 27,
+    "end_within_300ms": 0.95,
+    "end_count": 20
+   },
+   "coverage": {
+    "lines": 20,
+    "missed": 0,
+    "missed_rate": 0.0,
+    "loud_lines": 0,
+    "loud_missed": 0,
+    "loud_missed_rate": 0.0,
+    "cues": 49,
+    "extra": 0,
+    "extra_seconds": 0.0,
+    "start_median_ms": 40,
+    "start_within_300ms": 0.95
+   },
+   "punctuation": 3.77,
+   "breaks": {
+    "boundaries": 79,
+    "mid_word": 0,
+    "mid_word_rate": 0.0,
+    "examples": []
+   }
+  },
+  {
+   "id": "fleurs-ja-2",
+   "language": "ja",
+   "source": "FLEURS test (CC-BY 4.0), 20 cümle, id 1779–1803",
+   "duration": 296.94,
+   "asr_seconds": 10.17,
+   "cues": 51,
+   "asr": {
+    "wer": 0.0728,
+    "cer": 0.0728,
+    "ref_words": 1071,
+    "substitutions": 56,
+    "deletions": 12,
+    "insertions": 10,
+    "onset_median_ms": 50,
+    "onset_bias_ms": -15,
+    "onset_within_300ms": 1.0,
+    "onset_count": 20,
+    "end_median_ms": 68,
+    "end_bias_ms": -34,
+    "end_within_300ms": 0.85,
+    "end_count": 20
+   },
+   "coverage": {
+    "lines": 20,
+    "missed": 0,
+    "missed_rate": 0.0,
+    "loud_lines": 0,
+    "loud_missed": 0,
+    "loud_missed_rate": 0.0,
+    "cues": 51,
+    "extra": 0,
+    "extra_seconds": 0.0,
+    "start_median_ms": 50,
+    "start_within_300ms": 0.95
+   },
+   "punctuation": 5.05,
+   "breaks": {
+    "boundaries": 85,
+    "mid_word": 2,
+    "mid_word_rate": 0.0235,
+    "examples": [
+     "USAジ|ムナステ",
+     "サイトポ|ギネット"
+    ]
+   }
+  },
+  {
+   "id": "fleurs-ja-3",
+   "language": "ja",
+   "source": "FLEURS test (CC-BY 4.0), 20 cümle, id 1895–1916",
+   "duration": 259.92,
+   "asr_seconds": 8.96,
+   "cues": 47,
+   "asr": {
+    "wer": 0.088,
+    "cer": 0.088,
+    "ref_words": 977,
+    "substitutions": 58,
+    "deletions": 15,
+    "insertions": 13,
+    "onset_median_ms": 50,
+    "onset_bias_ms": -8,
+    "onset_within_300ms": 1.0,
+    "onset_count": 18,
+    "end_median_ms": 60,
+    "end_bias_ms": 19,
+    "end_within_300ms": 0.95,
+    "end_count": 20
+   },
+   "coverage": {
+    "lines": 20,
+    "missed": 0,
+    "missed_rate": 0.0,
+    "loud_lines": 0,
+    "loud_missed": 0,
+    "loud_missed_rate": 0.0,
+    "cues": 47,
+    "extra": 0,
+    "extra_seconds": 0.0,
+    "start_median_ms": 56,
+    "start_within_300ms": 0.9
+   },
+   "punctuation": 3.36,
+   "breaks": {
+    "boundaries": 74,
+    "mid_word": 0,
+    "mid_word_rate": 0.0,
+    "examples": []
+   }
+  }
+ ],
+ "summary": {
+  "asr": {
+   "ja": {
+    "wer": 0.0819,
+    "cer": 0.0819,
+    "ref_words": 3066,
+    "substitutions": 173,
+    "deletions": 40,
+    "insertions": 38,
+    "onset_median_ms": 42,
+    "onset_bias_ms": -13,
+    "onset_within_300ms": 1.0,
+    "onset_count": 54,
+    "end_median_ms": 62,
+    "end_bias_ms": 4,
+    "end_within_300ms": 0.917,
+    "end_count": 60,
+    "duration": 841.7,
+    "seconds": 29.3,
+    "speed": 28.8,
+    "coverage": {
+     "lines": 60,
+     "missed": 0,
+     "missed_rate": 0.0,
+     "loud_lines": 0,
+     "loud_missed": 0,
+     "loud_missed_rate": 0.0,
+     "cues": 147,
+     "extra": 0,
+     "extra_seconds": 0.0,
+     "start_median_ms": 46,
+     "start_within_300ms": 0.933
+    },
+    "breaks": {
+     "boundaries": 238,
+     "mid_word": 2,
+     "mid_word_rate": 0.0084,
+     "examples": [
+      "USAジ|ムナステ",
+      "サイトポ|ギネット"
+     ]
+    }
+   }
+  },
+  "mt": {}
+ }
+}

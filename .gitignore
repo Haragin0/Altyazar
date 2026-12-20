@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.venv-*/
+build/
+dist/
+.pytest_cache/
+
+# Büyük/yerel veriler
+models/
+indirilenler/
+tests/_cikti/
+olcum/kaynak/
+olcum/medya/
+olcum/yerel/
+
+# Ortam ve gizli bilgiler
+.env
+*.log
+
+# Araçların yerel dosyaları
+.claude/
+.vscode/
+.idea/

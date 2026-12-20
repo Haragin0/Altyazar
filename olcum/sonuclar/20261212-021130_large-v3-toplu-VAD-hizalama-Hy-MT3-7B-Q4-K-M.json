@@ -1,0 +1,249 @@
+{
+ "label": "large-v3 · toplu + VAD hizalama · Hy-MT3-7B-Q4_K_M",
+ "time": "2026-12-12T02:11:30",
+ "version": "0.1.0",
+ "config": {
+  "whisper_model": "large-v3",
+  "batched": true,
+  "batch_size": 8,
+  "chunk_length": 30,
+  "repair_gaps": true,
+  "repair_loud": true,
+  "snap_to_speech": true,
+  "level_quiet_speech": true,
+  "phrase_breaks": true,
+  "device": "cuda",
+  "engine": "llm",
+  "translation_model": "Hy-MT3-7B-Q4_K_M|p1",
+  "hotwords": "",
+  "glossary_terms": 0,
+  "cache": true
+ },
+ "load_seconds": 4.4,
+ "items": [
+  {
+   "id": "fleurs-ja-1",
+   "language": "ja",
+   "source": "FLEURS test (CC-BY 4.0), 20 cümle, id 1661–1685",
+   "duration": 284.88,
+   "asr_seconds": 0.01,
+   "cues": 44,
+   "asr": {
+    "wer": 0.0717,
+    "cer": 0.0717,
+    "ref_words": 1018,
+    "substitutions": 30,
+    "deletions": 39,
+    "insertions": 4,
+    "onset_median_ms": 4554,
+    "onset_bias_ms": -3664,
+    "onset_within_300ms": 0.353,
+    "onset_count": 17,
+    "end_median_ms": 231,
+    "end_bias_ms": -214,
+    "end_within_300ms": 0.6,
+    "end_count": 20
+   },
+   "coverage": {
+    "lines": 20,
+    "missed": 0,
+    "missed_rate": 0.0,
+    "loud_lines": 0,
+    "loud_missed": 0,
+    "loud_missed_rate": 0.0,
+    "cues": 44,
+    "extra": 0,
+    "extra_seconds": 0.0,
+    "start_median_ms": 228,
+    "start_within_300ms": 0.55
+   },
+   "punctuation": 1.01,
+   "breaks": {
+    "boundaries": 72,
+    "mid_word": 0,
+    "mid_word_rate": 0.0,
+    "examples": []
+   },
+   "mt": {
+    "en": {
+     "chrf": 60.34,
+     "chrf_ref": 63.73
+    },
+    "tr": {
+     "chrf": 57.5,
+     "chrf_ref": 61.31
+    }
+   }
+  },
+  {
+   "id": "fleurs-ja-2",
+   "language": "ja",
+   "source": "FLEURS test (CC-BY 4.0), 20 cümle, id 1779–1803",
+   "duration": 296.94,
+   "asr_seconds": 0.01,
+   "cues": 48,
+   "asr": {
+    "wer": 0.043,
+    "cer": 0.043,
+    "ref_words": 1071,
+    "substitutions": 36,
+    "deletions": 9,
+    "insertions": 1,
+    "onset_median_ms": 414,
+    "onset_bias_ms": -2472,
+    "onset_within_300ms": 0.4,
+    "onset_count": 20,
+    "end_median_ms": 98,
+    "end_bias_ms": -188,
+    "end_within_300ms": 0.7,
+    "end_count": 20
+   },
+   "coverage": {
+    "lines": 20,
+    "missed": 0,
+    "missed_rate": 0.0,
+    "loud_lines": 0,
+    "loud_missed": 0,
+    "loud_missed_rate": 0.0,
+    "cues": 48,
+    "extra": 0,
+    "extra_seconds": 0.0,
+    "start_median_ms": 329,
+    "start_within_300ms": 0.4
+   },
+   "punctuation": 3.18,
+   "breaks": {
+    "boundaries": 79,
+    "mid_word": 1,
+    "mid_word_rate": 0.0127,
+    "examples": [
+     "オサイト|ポギネッ"
+    ]
+   },
+   "mt": {
+    "en": {
+     "chrf": 62.71,
+     "chrf_ref": 64.3
+    },
+    "tr": {
+     "chrf": 57.24,
+     "chrf_ref": 58.09
+    }
+   }
+  },
+  {
+   "id": "fleurs-ja-3",
+   "language": "ja",
+   "source": "FLEURS test (CC-BY 4.0), 20 cümle, id 1895–1916",
+   "duration": 259.92,
+   "asr_seconds": 0.01,
+   "cues": 44,
+   "asr": {
+    "wer": 0.0583,
+    "cer": 0.0583,
+    "ref_words": 977,
+    "substitutions": 35,
+    "deletions": 15,
+    "insertions": 7,
+    "onset_median_ms": 56,
+    "onset_bias_ms": -1671,
+    "onset_within_300ms": 0.667,
+    "onset_count": 18,
+    "end_median_ms": 78,
+    "end_bias_ms": -108,
+    "end_within_300ms": 0.7,
+    "end_count": 20
+   },
+   "coverage": {
+    "lines": 20,
+    "missed": 0,
+    "missed_rate": 0.0,
+    "loud_lines": 0,
+    "loud_missed": 0,
+    "loud_missed_rate": 0.0,
+    "cues": 44,
+    "extra": 0,
+    "extra_seconds": 0.0,
+    "start_median_ms": 56,
+    "start_within_300ms": 0.8
+   },
+   "punctuation": 2.99,
+   "breaks": {
+    "boundaries": 73,
+    "mid_word": 1,
+    "mid_word_rate": 0.0137,
+    "examples": [
+     "いますこ|までの移"
+    ]
+   },
+   "mt": {
+    "en": {
+     "chrf": 61.18,
+     "chrf_ref": 64.34
+    },
+    "tr": {
+     "chrf": 56.15,
+     "chrf_ref": 58.03
+    }
+   }
+  }
+ ],
+ "summary": {
+  "asr": {
+   "ja": {
+    "wer": 0.0574,
+    "cer": 0.0574,
+    "ref_words": 3066,
+    "substitutions": 101,
+    "deletions": 63,
+    "insertions": 12,
+    "onset_median_ms": 334,
+    "onset_bias_ms": -2578,
+    "onset_within_300ms": 0.473,
+    "onset_count": 55,
+    "end_median_ms": 98,
+    "end_bias_ms": -170,
+    "end_within_300ms": 0.667,
+    "end_count": 60,
+    "duration": 841.7,
+    "seconds": 0.0,
+    "speed": 30214.8,
+    "coverage": {
+     "lines": 60,
+     "missed": 0,
+     "missed_rate": 0.0,
+     "loud_lines": 0,
+     "loud_missed": 0,
+     "loud_missed_rate": 0.0,
+     "cues": 136,
+     "extra": 0,
+     "extra_seconds": 0.0,
+     "start_median_ms": 180,
+     "start_within_300ms": 0.583
+    },
+    "breaks": {
+     "boundaries": 224,
+     "mid_word": 2,
+     "mid_word_rate": 0.0089,
+     "examples": [
+      "オサイト|ポギネッ",
+      "いますこ|までの移"
+     ]
+    }
+   }
+  },
+  "mt": {
+   "ja-en": {
+    "chrf": 61.47,
+    "seconds": 27.3,
+    "chrf_ref": 64.13
+   },
+   "ja-tr": {
+    "chrf": 56.99,
+    "seconds": 44.6,
+    "chrf_ref": 59.13
+   }
+  }
+ },
+ "mt_load_seconds": 3.6
+}

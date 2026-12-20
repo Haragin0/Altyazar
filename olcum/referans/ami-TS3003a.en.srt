@@ -1,0 +1,936 @@
+1
+00:00:13,460 --> 00:00:13,590
+So
+
+2
+00:00:14,310 --> 00:00:16,730
+good morning.
+
+3
+00:00:15,344 --> 00:00:15,568
+Morning.
+
+4
+00:00:15,370 --> 00:00:15,810
+Morning.
+
+5
+00:00:16,420 --> 00:00:16,700
+Morning.
+
+6
+00:00:16,730 --> 00:00:19,560
+I see you all find your places.
+
+7
+00:00:19,560 --> 00:00:21,250
+Is everybody sitting on the right place?
+
+8
+00:00:19,670 --> 00:00:20,030
+Yep.
+
+9
+00:00:21,250 --> 00:00:23,320
+Yeah?
+
+10
+00:00:23,320 --> 00:00:26,290
+I guess so.
+
+11
+00:00:26,290 --> 00:00:27,110
+So
+
+12
+00:00:32,640 --> 00:00:33,370
+Let's see.
+
+13
+00:00:35,950 --> 00:00:38,090
+First I will introduce myself.
+
+14
+00:00:38,090 --> 00:00:42,740
+I don't know if if everybody knows me, so I'm Bart, hello.
+
+15
+00:00:40,790 --> 00:00:41,490
+My name's Frank.
+
+16
+00:00:42,740 --> 00:00:43,810
+Hello.
+
+17
+00:00:42,990 --> 00:00:43,620
+I'm.
+
+18
+00:00:43,810 --> 00:00:44,410
+Bart.
+
+19
+00:00:44,410 --> 00:00:45,350
+Hello.
+
+20
+00:00:45,350 --> 00:00:45,900
+Hello.
+
+21
+00:00:45,900 --> 00:00:47,030
+Bart.
+
+22
+00:00:47,030 --> 00:00:48,420
+Welcome.
+
+23
+00:00:48,100 --> 00:00:48,440
+Thank you.
+
+24
+00:00:51,580 --> 00:00:54,150
+let's see.
+
+25
+00:00:54,290 --> 00:00:55,230
+let's start off
+
+26
+00:00:56,890 --> 00:00:58,010
+with a little presentation.
+
+27
+00:01:05,580 --> 00:01:08,350
+Now first I'll tell you a little bit about the setting.
+
+28
+00:01:08,350 --> 00:01:10,370
+You can see there are a few cameras here.
+
+29
+00:01:10,370 --> 00:01:11,140
+They'll record
+
+30
+00:01:11,930 --> 00:01:17,970
+our actions and you'll have wires and microphones that will record your voice.
+
+31
+00:01:18,210 --> 00:01:25,020
+there are also some microphones there but th you don't have to pay a lot of attention on those, because it will
+
+32
+00:01:26,210 --> 00:01:30,140
+disappear when you don't attend to it.
+
+33
+00:01:30,140 --> 00:01:34,240
+So is there a project documents folder?
+
+34
+00:01:34,240 --> 00:01:39,190
+There are some notes in it already I see, some documents.
+
+35
+00:01:39,580 --> 00:01:41,450
+I'll start with the presentation kick off.
+
+36
+00:01:46,870 --> 00:01:49,680
+Is being modified by the administrator.
+
+37
+00:01:50,430 --> 00:01:52,060
+okay.
+
+38
+00:01:52,060 --> 00:01:53,750
+Let's do it read only.
+
+39
+00:01:52,570 --> 00:01:53,530
+that's interesting.
+
+40
+00:01:56,660 --> 00:02:02,270
+Well I don't know if you've noticed, but we're working for Real Reaction.
+
+41
+00:02:02,700 --> 00:02:05,290
+it's a company in electronics.
+
+42
+00:02:05,290 --> 00:02:06,800
+We put fashion in electronics,
+
+43
+00:02:08,050 --> 00:02:14,760
+we make it work, we put a lot of effort in design and in the product itself.
+
+44
+00:02:14,760 --> 00:02:18,650
+I'm Bart the project manager so I'll direct you through the project.
+
+45
+00:02:20,630 --> 00:02:21,770
+This is our agenda.
+
+46
+00:02:23,840 --> 00:02:27,710
+we have our opening acquaintance, tool training, project plan description closing.
+
+47
+00:02:29,960 --> 00:02:39,020
+maybe I can sit down, then I can take some notes or Let's see.
+
+48
+00:02:41,340 --> 00:02:44,420
+Maybe you can take the minutes once in a while.
+
+49
+00:02:43,720 --> 00:02:44,000
+Sure.
+
+50
+00:02:44,420 --> 00:02:46,180
+I dunno it's not a lot of work, but just
+
+51
+00:02:47,030 --> 00:02:51,360
+if you hear something you can write down, just write it down.
+
+52
+00:02:51,910 --> 00:02:55,250
+as you can see it's the opening, aquaintance tool training.
+
+53
+00:02:55,250 --> 00:02:59,170
+Aquaintance is a point we've done a bit.
+
+54
+00:02:59,550 --> 00:03:03,140
+have you all seen the corporate website already?
+
+55
+00:03:02,450 --> 00:03:03,070
+Yep.
+
+56
+00:03:02,690 --> 00:03:02,860
+Yep.
+
+57
+00:03:03,070 --> 00:03:03,530
+Visit it.
+
+58
+00:03:03,140 --> 00:03:04,230
+Yeah.
+
+59
+00:03:04,230 --> 00:03:07,010
+Have you seen any flaws in it?
+
+60
+00:03:07,010 --> 00:03:09,490
+I think I found one.
+
+61
+00:03:09,490 --> 00:03:10,520
+No?
+
+62
+00:03:10,890 --> 00:03:12,640
+Can't say I paid much attention to it, but
+
+63
+00:03:13,520 --> 00:03:13,960
+I can
+
+64
+00:03:16,050 --> 00:03:17,530
+see if it works this way.
+
+65
+00:03:17,530 --> 00:03:20,540
+No, it doesn't work here.
+
+66
+00:03:20,540 --> 00:03:23,350
+Okay no problem.
+
+67
+00:03:23,350 --> 00:03:23,590
+But
+
+68
+00:03:25,100 --> 00:03:27,690
+on the corporate information side there's a th
+
+69
+00:03:28,950 --> 00:03:32,740
+there was Real Remote instead of Real Reaction.
+
+70
+00:03:32,160 --> 00:03:32,680
+Oh yeah.
+
+71
+00:03:32,740 --> 00:03:39,340
+Real Remote is not really the company we're we are, but it's just a little fault.
+
+72
+00:03:36,090 --> 00:03:36,480
+Okay.
+
+73
+00:03:36,480 --> 00:03:36,790
+Yeah.
+
+74
+00:03:40,210 --> 00:03:43,350
+okay, what are we going to do?
+
+75
+00:03:43,570 --> 00:03:47,350
+our project aim is as you can see a new remote control.
+
+76
+00:03:47,350 --> 00:03:51,130
+It has to be original, trendy, and user friendly.
+
+77
+00:03:51,130 --> 00:03:52,320
+So these are
+
+78
+00:03:53,490 --> 00:03:58,110
+the points why we also hired you.
+
+79
+00:03:58,110 --> 00:04:06,290
+We've got the Marketing Expert for the trendy and user friendly look.
+
+80
+00:03:58,310 --> 00:03:58,610
+Okay.
+
+81
+00:04:06,290 --> 00:04:08,940
+And Industrial Designer
+
+82
+00:04:09,990 --> 00:04:12,140
+there's also user friendly and a bit original.
+
+83
+00:04:13,410 --> 00:04:17,760
+And we've got our User Interface Designer.
+
+84
+00:04:17,200 --> 00:04:17,320
+Yep.
+
+85
+00:04:17,760 --> 00:04:18,500
+He's also
+
+86
+00:04:20,370 --> 00:04:22,060
+That's about the new remote control.
+
+87
+00:04:23,300 --> 00:04:24,290
+project method
+
+88
+00:04:26,220 --> 00:04:30,900
+is there are three phases we are going through.
+
+89
+00:04:30,900 --> 00:04:35,680
+First is functional des design, individual work, meetings.
+
+90
+00:04:35,680 --> 00:04:39,920
+After the functional design, then the conceptual design and the detailed design.
+
+91
+00:04:41,250 --> 00:04:46,840
+I had some role indications on here.
+
+92
+00:04:48,190 --> 00:04:51,780
+But I think you know it already by yourself.
+
+93
+00:04:51,780 --> 00:05:01,240
+The Industrial Designer is going to work on the working design, components design and a bit of the look and feel design.
+
+94
+00:05:01,880 --> 00:05:11,030
+the User Interface Designer is going to do the technical function design, user interface concept and user interface design.
+
+95
+00:05:11,030 --> 00:05:21,900
+And the marketing expert is doing a little bit of user requirement specification, trend watching and project product ev evaluation.
+
+96
+00:05:21,900 --> 00:05:24,730
+So that's a bit what you're going to do.
+
+97
+00:05:24,730 --> 00:05:26,520
+But that will be all worked out in
+
+98
+00:05:27,270 --> 00:05:28,160
+other meetings.
+
+99
+00:05:32,180 --> 00:05:35,240
+Then we've got our first tool training.
+
+100
+00:05:35,240 --> 00:05:42,630
+We are going to work with a lot of high-tech tools here, so it's ab it's handy if we have a little bit of training first.
+
+101
+00:05:42,630 --> 00:05:48,700
+As you can see we've got the smart boards here and here in the white board.
+
+102
+00:05:50,480 --> 00:05:55,790
+in the white board here there's a little tool bar on this side.
+
+103
+00:05:55,790 --> 00:05:56,820
+Here are some functions.
+
+104
+00:05:56,820 --> 00:05:57,900
+You can save.
+
+105
+00:05:57,900 --> 00:06:02,510
+N these functions we don't have anything to do with, only undo, you can undo a little
+
+106
+00:06:04,180 --> 00:06:05,630
+piece of drawing.
+
+107
+00:06:05,630 --> 00:06:08,970
+A blank new document for each person.
+
+108
+00:06:09,150 --> 00:06:11,440
+select a pen, eraser.
+
+109
+00:06:11,440 --> 00:06:14,230
+Capture we don't have to do anything with.
+
+110
+00:06:14,740 --> 00:06:18,670
+then we've got our pen.
+
+111
+00:06:18,670 --> 00:06:20,050
+This pen.
+
+112
+00:06:20,050 --> 00:06:23,470
+It's really funny because you can draw with it on this page
+
+113
+00:06:20,190 --> 00:06:20,660
+'Kay.
+
+114
+00:06:24,690 --> 00:06:29,280
+in the think it is form of.
+
+115
+00:06:29,280 --> 00:06:33,050
+You can also select the current colour and the line width.
+
+116
+00:06:33,050 --> 00:06:36,730
+But then first you have to select the pen function.
+
+117
+00:06:36,730 --> 00:06:40,110
+But we're going to work with it in a minute.
+
+118
+00:06:40,110 --> 00:06:42,610
+So okay.
+
+119
+00:06:43,010 --> 00:06:48,730
+that's very simple and it's easy to draw your findings and drawings on there.
+
+120
+00:06:50,380 --> 00:06:50,810
+then
+
+121
+00:06:52,400 --> 00:06:55,130
+a short thing about documents.
+
+122
+00:06:55,130 --> 00:06:59,350
+We've got our shared folder, project project what was it?
+
+123
+00:06:59,350 --> 00:07:02,790
+Project documents I think.
+
+124
+00:07:02,790 --> 00:07:08,950
+But all you will found that already because there are a lot of documents in it already, so it will be okay.
+
+125
+00:07:08,950 --> 00:07:16,970
+And these are available on the smart boards as well, so if you have a document you wanna show, just open it from the folder.
+
+126
+00:07:15,260 --> 00:07:15,650
+Okay.
+
+127
+00:07:16,270 --> 00:07:16,380
+Yeah.
+
+128
+00:07:19,410 --> 00:07:20,970
+Here is a simple tool bar.
+
+129
+00:07:20,970 --> 00:07:27,510
+It's what I just said, it's save, print, move back or forward one page.
+
+130
+00:07:27,510 --> 00:07:29,470
+You can switch between the different drawings.
+
+131
+00:07:32,640 --> 00:07:34,790
+And then we're going to try out the white board.
+
+132
+00:07:36,780 --> 00:07:41,190
+So as you can see we g all going to draw a animal.
+
+133
+00:07:41,190 --> 00:07:41,700
+Just to
+
+134
+00:07:43,720 --> 00:07:47,850
+just to get a bit familiar with it.
+
+135
+00:07:47,850 --> 00:07:49,320
+Mouse wasn't running away.
+
+136
+00:07:49,280 --> 00:07:50,060
+That was interesting.
+
+137
+00:07:51,330 --> 00:07:53,510
+Is everybody is anybody playing with the mouse?
+
+138
+00:07:53,510 --> 00:07:53,940
+No.
+
+139
+00:07:53,940 --> 00:07:55,340
+Okay.
+
+140
+00:07:55,300 --> 00:07:55,780
+Innocent.
+
+141
+00:07:55,340 --> 00:07:57,210
+We're going to draw animal.
+
+142
+00:07:58,290 --> 00:07:58,880
+And
+
+143
+00:07:59,650 --> 00:08:03,670
+just sum up a few of its favourite characteristics.
+
+144
+00:08:05,560 --> 00:08:06,730
+the only thing we have to
+
+145
+00:08:07,620 --> 00:08:12,130
+look after is that we use different colours, and different line width.
+
+146
+00:08:12,390 --> 00:08:16,070
+there's I can start from now.
+
+147
+00:08:16,070 --> 00:08:17,870
+I will.
+
+148
+00:08:17,870 --> 00:08:21,770
+You can use this pen by holding it like a like a little child.
+
+149
+00:08:21,770 --> 00:08:28,010
+Because if you hold it like this, the sensors will get blocked and then the drawing won't get good.
+
+150
+00:08:26,210 --> 00:08:26,560
+Okay.
+
+151
+00:08:26,740 --> 00:08:26,930
+'Kay.
+
+152
+00:08:29,300 --> 00:08:32,000
+Another thing is you have to be
+
+153
+00:08:32,740 --> 00:08:33,660
+a bit slow.
+
+154
+00:08:33,660 --> 00:08:38,950
+'Cause if you're going to draw like really fast then the pen won't hold up.
+
+155
+00:08:38,950 --> 00:08:42,510
+So we choose form of current colour
+
+156
+00:08:43,980 --> 00:08:48,980
+I think grey is appropriate.
+
+157
+00:08:48,980 --> 00:08:49,900
+Then the line width.
+
+158
+00:08:49,900 --> 00:08:55,020
+I think seven will be nice.
+
+159
+00:08:55,020 --> 00:08:58,630
+Now you'll see my drawing capabilities.
+
+160
+00:08:58,630 --> 00:09:01,010
+These are not very much, but,
+
+161
+00:09:04,310 --> 00:09:05,790
+see you have to do it real slow.
+
+162
+00:09:14,370 --> 00:09:15,350
+Oh
+
+163
+00:09:29,810 --> 00:09:30,190
+Sure.
+
+164
+00:09:31,130 --> 00:09:38,000
+Ah I was trying to draw a dolphin, but I think his nose has to be a little bit But it's close.
+
+165
+00:09:37,620 --> 00:09:38,930
+I'm thinking about a swordfish.
+
+166
+00:09:39,620 --> 00:09:42,040
+So what yeah it's this is bit of the swordfish.
+
+167
+00:09:39,900 --> 00:09:40,470
+Yeah.
+
+168
+00:09:40,470 --> 00:09:40,630
+Yeah.
+
+169
+00:09:42,040 --> 00:09:43,310
+Yeah, he hasn't got an eye.
+
+170
+00:09:44,940 --> 00:09:46,550
+Woah.
+
+171
+00:09:46,550 --> 00:09:47,750
+Now we've got another function.
+
+172
+00:09:47,750 --> 00:09:50,630
+We've got the eraser.
+
+173
+00:09:50,630 --> 00:09:51,970
+And then you can undo
+
+174
+00:09:53,540 --> 00:09:55,760
+this easily.
+
+175
+00:09:55,670 --> 00:09:55,970
+Meat.
+
+176
+00:09:56,840 --> 00:09:58,780
+Ah it's okay.
+
+177
+00:09:58,780 --> 00:10:04,290
+And I've got to write down a few of its characteristics.
+
+178
+00:10:06,500 --> 00:10:06,910
+is
+
+179
+00:10:12,420 --> 00:10:14,690
+They've got no text tool, no.
+
+180
+00:10:29,520 --> 00:10:30,670
+Okay.
+
+181
+00:10:30,670 --> 00:10:36,770
+This is typically a undo action, I think.
+
+182
+00:10:33,990 --> 00:10:35,420
+Yeah.
+
+183
+00:10:36,770 --> 00:10:37,600
+Pen.
+
+184
+00:10:39,890 --> 00:10:41,070
+Maybe you have to hold it a bit
+
+185
+00:10:43,000 --> 00:10:44,080
+upside-down.
+
+186
+00:10:44,080 --> 00:10:50,730
+I think that's it because if you wan ar are going to do it like this then it will be a stripe.
+
+187
+00:10:50,730 --> 00:10:53,190
+But I don't know, I'm just trying.
+
+188
+00:10:58,420 --> 00:11:01,820
+This is not my work, okay.
+
+189
+00:11:01,820 --> 00:11:03,000
+Maybe you have to use
+
+190
+00:11:10,810 --> 00:11:11,260
+Oh.
+
+191
+00:11:24,840 --> 00:11:29,290
+I think it's a it wants to draw a another animal?
+
+192
+00:11:29,290 --> 00:11:29,800
+I don't know.
+
+193
+00:11:31,570 --> 00:11:33,190
+It lives for the fun.
+
+194
+00:11:34,960 --> 00:11:35,430
+So
+
+195
+00:11:40,240 --> 00:11:43,190
+It's my characteristic characteristic about the dolphin.
+
+196
+00:11:43,190 --> 00:11:44,770
+It lives for the fun.
+
+197
+00:11:44,560 --> 00:11:45,040
+Okay.
+
+198
+00:11:44,770 --> 00:11:51,940
+So now I'm gonna hand over the pen on the new blank sheet to you.
+
+199
+00:11:44,990 --> 00:11:45,280
+Okay.
+
+200
+00:11:51,940 --> 00:11:54,070
+Go ahead.
+
+201
+00:11:52,060 --> 00:11:52,460
+Thank you.
+
+202
+00:11:54,350 --> 00:11:56,290
+Okay.
+
+203
+00:12:01,270 --> 00:12:02,500
+Gonna use a different line width.
+
+204
+00:12:04,630 --> 00:12:06,130
+And I'm gonna draw in black.
+
+205
+00:12:09,640 --> 00:12:12,280
+There.
+
+206
+00:12:12,280 --> 00:12:15,840
+'Kay, I'm not much of an artist, but here we go.
+
+207
+00:12:23,560 --> 00:12:28,380
+Maybe it's easier to draw the smaller line width, I think.
+
+208
+00:12:28,380 --> 00:12:31,260
+Because this is going a lot better than I did.
+
+209
+00:12:47,040 --> 00:12:47,470
+A sheep.
+
+210
+00:13:23,260 --> 00:13:25,400
+Okay.
+
+211
+00:13:25,400 --> 00:13:25,980
+This is my.
+
+212
+00:13:32,210 --> 00:13:32,590
+Sheep.
+
+213
+00:13:38,220 --> 00:13:39,830
+It's nice.
+
+214
+00:13:40,500 --> 00:13:41,630
+With of course
+
+215
+00:13:49,940 --> 00:13:53,200
+little blue dot they always get sprayed on their butts.
+
+216
+00:13:54,990 --> 00:13:56,690
+It's a real dead sheep, yeah.
+
+217
+00:13:55,070 --> 00:13:55,660
+There.
+
+218
+00:13:56,510 --> 00:13:57,410
+Yeah.
+
+219
+00:13:56,690 --> 00:14:00,810
+For recognition, yeah, I see.
+
+220
+00:14:03,190 --> 00:14:05,510
+maybe you can also write your name somewhere.
+
+221
+00:14:03,570 --> 00:14:03,800
+'Kay.
+
+222
+00:14:05,510 --> 00:14:06,250
+On just a
+
+223
+00:14:06,480 --> 00:14:06,930
+They are
+
+224
+00:14:09,350 --> 00:14:09,770
+Come on.
+
+225
+00:14:18,820 --> 00:14:20,490
+You have to go really slow when you're writing.
+
+226
+00:14:21,610 --> 00:14:22,420
+Yeah.
+
+227
+00:14:39,440 --> 00:14:41,440
+They're brilliant animal animals.
+
+228
+00:14:41,440 --> 00:14:43,160
+And that's just a little me thingy.
+
+229
+00:14:44,450 --> 00:14:44,760
+So.
+
+230
+00:14:48,550 --> 00:14:51,910
+Guess I'll pass the pen to our User Interface Designer.
+
+231
+00:14:49,600 --> 00:14:50,860
+Okay.
+
+232
+00:14:49,790 --> 00:14:50,210
+Nice.
+
+233
+00:14:52,440 --> 00:14:55,400
+I'm just gonna draw its head, but
+
+234
+00:14:57,900 --> 00:14:58,390
+Let's see.
+

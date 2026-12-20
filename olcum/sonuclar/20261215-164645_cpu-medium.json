@@ -1,0 +1,105 @@
+{
+ "label": "cpu-medium",
+ "time": "2026-12-15T16:46:45",
+ "version": "0.2.0",
+ "config": {
+  "whisper_model": "medium",
+  "batched": false,
+  "batch_size": 8,
+  "chunk_length": 30,
+  "repair_gaps": true,
+  "repair_loud": true,
+  "snap_to_speech": true,
+  "level_quiet_speech": true,
+  "phrase_breaks": true,
+  "device": "cpu",
+  "engine": "",
+  "translation_model": "",
+  "hotwords": "",
+  "glossary_terms": 0,
+  "cache": false
+ },
+ "load_seconds": 145.9,
+ "items": [
+  {
+   "id": "fleurs-tr-1",
+   "language": "tr",
+   "source": "FLEURS test (CC-BY 4.0), 20 cümle, id 1660–1681",
+   "duration": 286.38,
+   "asr_seconds": 200.69,
+   "cues": 50,
+   "asr": {
+    "wer": 0.093,
+    "cer": 0.0358,
+    "ref_words": 344,
+    "substitutions": 21,
+    "deletions": 3,
+    "insertions": 8,
+    "onset_median_ms": 101,
+    "onset_bias_ms": 163,
+    "onset_within_300ms": 0.95,
+    "onset_count": 20,
+    "end_median_ms": 62,
+    "end_bias_ms": -6,
+    "end_within_300ms": 0.895,
+    "end_count": 19
+   },
+   "coverage": {
+    "lines": 20,
+    "missed": 0,
+    "missed_rate": 0.0,
+    "loud_lines": 5,
+    "loud_missed": 0,
+    "loud_missed_rate": 0.0,
+    "short_lines": 0,
+    "short_missed": 0,
+    "short_missed_rate": 0.0,
+    "cues": 50,
+    "extra": 0,
+    "extra_seconds": 0.0,
+    "start_median_ms": 101,
+    "start_within_300ms": 0.95
+   }
+  }
+ ],
+ "summary": {
+  "asr": {
+   "tr": {
+    "wer": 0.093,
+    "cer": 0.0358,
+    "ref_words": 344,
+    "substitutions": 21,
+    "deletions": 3,
+    "insertions": 8,
+    "onset_median_ms": 101,
+    "onset_bias_ms": 163,
+    "onset_within_300ms": 0.95,
+    "onset_count": 20,
+    "end_median_ms": 62,
+    "end_bias_ms": -6,
+    "end_within_300ms": 0.895,
+    "end_count": 19,
+    "duration": 286.4,
+    "seconds": 200.7,
+    "speed": 1.4,
+    "coverage": {
+     "lines": 20,
+     "missed": 0,
+     "missed_rate": 0.0,
+     "loud_lines": 5,
+     "loud_missed": 0,
+     "loud_missed_rate": 0.0,
+     "short_lines": 0,
+     "short_missed": 0,
+     "short_missed_rate": 0.0,
+     "cues": 50,
+     "extra": 0,
+     "extra_seconds": 0.0,
+     "start_median_ms": 101,
+     "start_within_300ms": 0.95
+    }
+   }
+  },
+  "mt": {}
+ }
+}

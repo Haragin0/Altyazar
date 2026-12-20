@@ -1,0 +1,214 @@
+{
+ "label": "FLEURS ja · large-v3 · 8 sn",
+ "time": "2026-12-12T01:36:58",
+ "version": "0.1.0",
+ "config": {
+  "whisper_model": "large-v3",
+  "batched": true,
+  "batch_size": 8,
+  "chunk_length": 8,
+  "repair_gaps": true,
+  "snap_to_speech": true,
+  "level_quiet_speech": true,
+  "phrase_breaks": true,
+  "device": "cuda",
+  "engine": "",
+  "translation_model": "",
+  "hotwords": "",
+  "cache": false
+ },
+ "load_seconds": 4.3,
+ "items": [
+  {
+   "id": "fleurs-ja-1",
+   "language": "ja",
+   "source": "FLEURS test (CC-BY 4.0), 20 cümle, id 1661–1685",
+   "duration": 284.88,
+   "asr_seconds": 15.47,
+   "cues": 45,
+   "asr": {
+    "wer": 0.0511,
+    "cer": 0.0511,
+    "ref_words": 1018,
+    "substitutions": 38,
+    "deletions": 9,
+    "insertions": 5,
+    "onset_median_ms": 312,
+    "onset_bias_ms": -1259,
+    "onset_within_300ms": 0.421,
+    "onset_count": 19,
+    "end_median_ms": 70,
+    "end_bias_ms": -65,
+    "end_within_300ms": 0.75,
+    "end_count": 20
+   },
+   "coverage": {
+    "lines": 20,
+    "missed": 0,
+    "missed_rate": 0.0,
+    "loud_lines": 0,
+    "loud_missed": 0,
+    "loud_missed_rate": 0.0,
+    "cues": 45,
+    "extra": 0,
+    "extra_seconds": 0.0,
+    "start_median_ms": 206,
+    "start_within_300ms": 0.6
+   },
+   "punctuation": 0.69,
+   "breaks": {
+    "boundaries": 75,
+    "mid_word": 3,
+    "mid_word_rate": 0.04,
+    "examples": [
+     "ださい乾|いた粉を",
+     "ります漏|れきいた",
+     "んだりた|くましい"
+    ]
+   }
+  },
+  {
+   "id": "fleurs-ja-2",
+   "language": "ja",
+   "source": "FLEURS test (CC-BY 4.0), 20 cümle, id 1779–1803",
+   "duration": 296.94,
+   "asr_seconds": 16.25,
+   "cues": 47,
+   "asr": {
+    "wer": 0.0542,
+    "cer": 0.0542,
+    "ref_words": 1071,
+    "substitutions": 37,
+    "deletions": 17,
+    "insertions": 4,
+    "onset_median_ms": 300,
+    "onset_bias_ms": -936,
+    "onset_within_300ms": 0.474,
+    "onset_count": 19,
+    "end_median_ms": 70,
+    "end_bias_ms": -67,
+    "end_within_300ms": 0.85,
+    "end_count": 20
+   },
+   "coverage": {
+    "lines": 20,
+    "missed": 0,
+    "missed_rate": 0.0,
+    "loud_lines": 0,
+    "loud_missed": 0,
+    "loud_missed_rate": 0.0,
+    "cues": 47,
+    "extra": 0,
+    "extra_seconds": 0.0,
+    "start_median_ms": 301,
+    "start_within_300ms": 0.45
+   },
+   "punctuation": 1.85,
+   "breaks": {
+    "boundaries": 77,
+    "mid_word": 1,
+    "mid_word_rate": 0.013,
+    "examples": [
+     "オサイト|トギネッ"
+    ]
+   }
+  },
+  {
+   "id": "fleurs-ja-3",
+   "language": "ja",
+   "source": "FLEURS test (CC-BY 4.0), 20 cümle, id 1895–1916",
+   "duration": 259.92,
+   "asr_seconds": 14.81,
+   "cues": 45,
+   "asr": {
+    "wer": 0.0798,
+    "cer": 0.0798,
+    "ref_words": 977,
+    "substitutions": 34,
+    "deletions": 31,
+    "insertions": 13,
+    "onset_median_ms": 268,
+    "onset_bias_ms": -1422,
+    "onset_within_300ms": 0.588,
+    "onset_count": 17,
+    "end_median_ms": 66,
+    "end_bias_ms": -62,
+    "end_within_300ms": 0.75,
+    "end_count": 20
+   },
+   "coverage": {
+    "lines": 20,
+    "missed": 0,
+    "missed_rate": 0.0,
+    "loud_lines": 0,
+    "loud_missed": 0,
+    "loud_missed_rate": 0.0,
+    "cues": 45,
+    "extra": 0,
+    "extra_seconds": 0.0,
+    "start_median_ms": 263,
+    "start_within_300ms": 0.7
+   },
+   "punctuation": 1.03,
+   "breaks": {
+    "boundaries": 70,
+    "mid_word": 2,
+    "mid_word_rate": 0.0286,
+    "examples": [
+     "います同|じように",
+     "ボダバイ|クタクシ"
+    ]
+   }
+  }
+ ],
+ "summary": {
+  "asr": {
+   "ja": {
+    "wer": 0.0613,
+    "cer": 0.0613,
+    "ref_words": 3066,
+    "substitutions": 109,
+    "deletions": 57,
+    "insertions": 22,
+    "onset_median_ms": 300,
+    "onset_bias_ms": -1198,
+    "onset_within_300ms": 0.491,
+    "onset_count": 55,
+    "end_median_ms": 70,
+    "end_bias_ms": -65,
+    "end_within_300ms": 0.783,
+    "end_count": 60,
+    "duration": 841.7,
+    "seconds": 46.5,
+    "speed": 18.1,
+    "coverage": {
+     "lines": 60,
+     "missed": 0,
+     "missed_rate": 0.0,
+     "loud_lines": 0,
+     "loud_missed": 0,
+     "loud_missed_rate": 0.0,
+     "cues": 137,
+     "extra": 0,
+     "extra_seconds": 0.0,
+     "start_median_ms": 263,
+     "start_within_300ms": 0.583
+    },
+    "breaks": {
+     "boundaries": 222,
+     "mid_word": 6,
+     "mid_word_rate": 0.027,
+     "examples": [
+      "ださい乾|いた粉を",
+      "ります漏|れきいた",
+      "んだりた|くましい",
+      "オサイト|トギネッ",
+      "います同|じように",
+      "ボダバイ|クタクシ"
+     ]
+    }
+   }
+  },
+  "mt": {}
+ }
+}

@@ -1,0 +1,219 @@
+{
+ "label": "turbo · toplu",
+ "time": "2026-12-09T23:45:13",
+ "version": "0.1.0",
+ "config": {
+  "whisper_model": "large-v3-turbo",
+  "batched": true,
+  "batch_size": 8,
+  "device": "cuda",
+  "engine": "nllb",
+  "translation_model": "nllb-200-distilled-1.3B",
+  "hotwords": ""
+ },
+ "load_seconds": 4.6,
+ "items": [
+  {
+   "id": "fleurs-en-1",
+   "language": "en",
+   "source": "FLEURS test (CC-BY 4.0), 20 cümle, id 1660–1681",
+   "duration": 194.84,
+   "asr_seconds": 2.56,
+   "cues": 44,
+   "asr": {
+    "wer": 0.0355,
+    "cer": 0.0138,
+    "ref_words": 423,
+    "substitutions": 12,
+    "deletions": 2,
+    "insertions": 1,
+    "onset_median_ms": 390,
+    "onset_bias_ms": -318,
+    "onset_within_300ms": 0.2,
+    "onset_count": 20
+   },
+   "mt": {
+    "tr": {
+     "chrf": 63.86,
+     "chrf_ref": 64.99
+    }
+   }
+  },
+  {
+   "id": "fleurs-en-2",
+   "language": "en",
+   "source": "FLEURS test (CC-BY 4.0), 20 cümle, id 1775–1798",
+   "duration": 220.62,
+   "asr_seconds": 2.83,
+   "cues": 46,
+   "asr": {
+    "wer": 0.0186,
+    "cer": 0.0048,
+    "ref_words": 431,
+    "substitutions": 7,
+    "deletions": 1,
+    "insertions": 0,
+    "onset_median_ms": 396,
+    "onset_bias_ms": -399,
+    "onset_within_300ms": 0.316,
+    "onset_count": 19
+   },
+   "mt": {
+    "tr": {
+     "chrf": 67.22,
+     "chrf_ref": 68.64
+    }
+   }
+  },
+  {
+   "id": "fleurs-en-3",
+   "language": "en",
+   "source": "FLEURS test (CC-BY 4.0), 20 cümle, id 1893–1914",
+   "duration": 195.84,
+   "asr_seconds": 2.34,
+   "cues": 42,
+   "asr": {
+    "wer": 0.0425,
+    "cer": 0.0182,
+    "ref_words": 400,
+    "substitutions": 16,
+    "deletions": 0,
+    "insertions": 1,
+    "onset_median_ms": 354,
+    "onset_bias_ms": -329,
+    "onset_within_300ms": 0.368,
+    "onset_count": 19
+   },
+   "mt": {
+    "tr": {
+     "chrf": 63.2,
+     "chrf_ref": 65.29
+    }
+   }
+  },
+  {
+   "id": "fleurs-tr-1",
+   "language": "tr",
+   "source": "FLEURS test (CC-BY 4.0), 20 cümle, id 1660–1681",
+   "duration": 286.38,
+   "asr_seconds": 3.27,
+   "cues": 50,
+   "asr": {
+    "wer": 0.0429,
+    "cer": 0.0138,
+    "ref_words": 350,
+    "substitutions": 11,
+    "deletions": 2,
+    "insertions": 2,
+    "onset_median_ms": 325,
+    "onset_bias_ms": -309,
+    "onset_within_300ms": 0.4,
+    "onset_count": 20
+   },
+   "mt": {
+    "en": {
+     "chrf": 65.03,
+     "chrf_ref": 68.62
+    }
+   }
+  },
+  {
+   "id": "fleurs-tr-2",
+   "language": "tr",
+   "source": "FLEURS test (CC-BY 4.0), 20 cümle, id 1775–1798",
+   "duration": 271.62,
+   "asr_seconds": 3.2,
+   "cues": 47,
+   "asr": {
+    "wer": 0.0976,
+    "cer": 0.0681,
+    "ref_words": 369,
+    "substitutions": 11,
+    "deletions": 24,
+    "insertions": 1,
+    "onset_median_ms": 344,
+    "onset_bias_ms": -317,
+    "onset_within_300ms": 0.375,
+    "onset_count": 16
+   },
+   "mt": {
+    "en": {
+     "chrf": 65.09,
+     "chrf_ref": 71.37
+    }
+   }
+  },
+  {
+   "id": "fleurs-tr-3",
+   "language": "tr",
+   "source": "FLEURS test (CC-BY 4.0), 20 cümle, id 1893–1914",
+   "duration": 228.72,
+   "asr_seconds": 2.77,
+   "cues": 38,
+   "asr": {
+    "wer": 0.1461,
+    "cer": 0.1418,
+    "ref_words": 308,
+    "substitutions": 9,
+    "deletions": 36,
+    "insertions": 0,
+    "onset_median_ms": 389,
+    "onset_bias_ms": -700,
+    "onset_within_300ms": 0.25,
+    "onset_count": 16
+   },
+   "mt": {
+    "en": {
+     "chrf": 62.34,
+     "chrf_ref": 72.16
+    }
+   }
+  }
+ ],
+ "summary": {
+  "asr": {
+   "en": {
+    "wer": 0.0319,
+    "cer": 0.0119,
+    "ref_words": 1254,
+    "substitutions": 35,
+    "deletions": 3,
+    "insertions": 2,
+    "onset_median_ms": 385,
+    "onset_bias_ms": -348,
+    "onset_within_300ms": 0.293,
+    "onset_count": 58,
+    "duration": 611.3,
+    "seconds": 7.7,
+    "speed": 79.1
+   },
+   "tr": {
+    "wer": 0.0935,
+    "cer": 0.0711,
+    "ref_words": 1027,
+    "substitutions": 31,
+    "deletions": 62,
+    "insertions": 3,
+    "onset_median_ms": 355,
+    "onset_bias_ms": -432,
+    "onset_within_300ms": 0.346,
+    "onset_count": 52,
+    "duration": 786.7,
+    "seconds": 9.2,
+    "speed": 85.1
+   }
+  },
+  "mt": {
+   "en-tr": {
+    "chrf": 64.89,
+    "seconds": 5.1,
+    "chrf_ref": 66.41
+   },
+   "tr-en": {
+    "chrf": 64.24,
+    "seconds": 4.3,
+    "chrf_ref": 70.71
+   }
+  }
+ }
+}
