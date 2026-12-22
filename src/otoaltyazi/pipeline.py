@@ -31,7 +31,8 @@ def _noop(stage: str, value: float, message: str = "") -> None:
 
 
 def output_dir_for(media_path: str | Path, settings: config.Settings) -> Path:
-    return Path(settings.output_dir) if settings.output_dir else Path(media_path).resolve().parent
+    """Çıktıları kaynak videodan bağımsız kullanıcı klasörüne yazar."""
+    return settings.resolved_output_dir()
 
 
 def default_project_path(media_path: str | Path, settings: config.Settings) -> Path:
@@ -474,15 +475,16 @@ def retranscribe_range(project: Project, start: float, end: float, settings: con
 
 
 def _range_audio(media_path: Path, start: float, end: float):
-    """Aralığın sesi; yalnızca o bölüm çözülür, olmazsa dosyanın tamamından kesilir."""
-    from .transcribe import SAMPLE_RATE, decode_audio, decode_range
+    """Yalnızca seçilen aralığı çözer; hata olursa tüm videoyu belleğe almaz."""
+    from .transcribe import decode_range
 
     try:
         return decode_range(media_path, start, end)
     except Exception as exc:
-        log.warning("Aralık doğrudan çözülemedi (%s); dosyanın tamamı çözülüyor.", exc)
-        audio = decode_audio(media_path)
-        return audio[int(start * SAMPLE_RATE): int(end * SAMPLE_RATE)]
+        raise RuntimeError(
+            f"Seçilen ses aralığı çözülemedi ({start:.2f}–{end:.2f} sn): {exc}. "
+            "Kaynak dosyanın okunabildiğini ve FFmpeg/PyAV desteğini kontrol edin."
+        ) from exc
 
 
 def apply_retranscription(project: Project, result: dict) -> tuple[int, int]:

@@ -9,7 +9,7 @@ import sys
 from dataclasses import asdict, dataclass, field, fields
 from pathlib import Path
 
-from . import APP_NAME
+from . import APP_DISPLAY_NAME, APP_NAME
 
 log = logging.getLogger(__name__)
 
@@ -91,6 +91,11 @@ def default_models_dir() -> Path:
     return PROJECT_ROOT / "models" if _RUNNING_FROM_SOURCE else local_dir() / "models"
 
 
+def default_output_dir() -> Path:
+    """Kullanıcı çıktıları için kaynak videodan bağımsız, yazılabilir varsayılan klasör."""
+    return Path.home() / "Documents" / APP_DISPLAY_NAME
+
+
 def default_download_dir() -> Path:
     if _RUNNING_FROM_SOURCE:
         return PROJECT_ROOT / "indirilenler"
@@ -144,7 +149,7 @@ class Settings:
     bilingual: bool = False  # hedef dil altyazılarını orijinalle birlikte (çift dilli) yaz
     hard_langs: list[str] = field(default_factory=list)  # boşsa ilk hedef dil
     soft_container: str = "auto"  # auto | mkv
-    output_dir: str = ""  # boşsa videonun klasörü
+    output_dir: str = field(default_factory=lambda: str(default_output_dir()))
     # Yakma stili
     burn_font_scale: float = 1.0
     burn_position: str = "bottom"  # bottom | raised | top
@@ -169,6 +174,9 @@ class Settings:
 
     def resolved_models_dir(self) -> Path:
         return Path(self.models_dir) if self.models_dir else default_models_dir()
+
+    def resolved_output_dir(self) -> Path:
+        return Path(self.output_dir).expanduser() if self.output_dir else default_output_dir()
 
     def resolved_download_dir(self) -> Path:
         return Path(self.download_dir) if self.download_dir else default_download_dir()
@@ -204,6 +212,8 @@ class Settings:
             else:
                 ok = isinstance(value, str)
             if ok:
+                if f.name == "output_dir" and not value.strip():
+                    value = str(default_output_dir())
                 kwargs[f.name] = value
             else:
                 log.warning("Ayar yok sayıldı (geçersiz tür): %s=%r", f.name, value)

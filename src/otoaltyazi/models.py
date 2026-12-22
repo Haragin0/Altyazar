@@ -4,6 +4,8 @@ from __future__ import annotations
 
 import json
 import os
+import stat
+import tempfile
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -167,11 +169,29 @@ class Project:
         return project
 
     def save(self, path: str | Path) -> None:
-        path = Path(path)
+        """Projeyi atomik kaydeder; oluşturulan dosya salt okunur bırakılmaz."""
+        path = Path(path).expanduser()
         path.parent.mkdir(parents=True, exist_ok=True)
-        tmp = path.with_name(path.name + ".tmp")
-        tmp.write_text(json.dumps(self.to_dict(), ensure_ascii=False, indent=1), encoding="utf-8")
-        os.replace(tmp, path)
+        payload = json.dumps(self.to_dict(), ensure_ascii=False, indent=1).encode("utf-8")
+        fd, tmp_name = tempfile.mkstemp(prefix=f".{path.name}.", suffix=".tmp", dir=path.parent)
+        tmp = Path(tmp_name)
+        try:
+            with os.fdopen(fd, "wb") as stream:
+                stream.write(payload)
+                stream.flush()
+                os.fsync(stream.fileno())
+            # Windows'ta mevcut hedef salt okunursa os.replace başarısız olabilir.
+            if path.exists() and not (path.stat().st_mode & stat.S_IWRITE):
+                path.chmod(path.stat().st_mode | stat.S_IWRITE)
+            tmp.chmod(tmp.stat().st_mode | stat.S_IWRITE)
+            os.replace(tmp, path)
+            path.chmod(path.stat().st_mode | stat.S_IWRITE)
+        except OSError as exc:
+            try:
+                tmp.unlink(missing_ok=True)
+            except OSError:
+                pass
+            raise OSError(f"Proje kaydedilemedi: '{path}'. Klasör iznini ve dosyanın başka bir programda açık olup olmadığını kontrol edin. ({exc})") from exc
 
     @classmethod
     def load(cls, path: str | Path) -> Project:

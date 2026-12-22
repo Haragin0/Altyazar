@@ -738,13 +738,13 @@ class ProfilePage(Page):
         holder = QWidget()
         line = QHBoxLayout(holder)
         line.setContentsMargins(0, 0, 0, 0)
-        self.out_edit = QLineEdit(settings.output_dir)
-        self.out_edit.setPlaceholderText("Videonun yanına")
+        self.out_edit = QLineEdit(str(settings.resolved_output_dir()))
+        self.out_edit.setPlaceholderText(r"Belgeler\Altyazar")
         browse = QPushButton("Seç…")
         browse.clicked.connect(self._browse)
         line.addWidget(self.out_edit, 1)
         line.addWidget(browse)
-        box.add_row("Çıktı klasörü", holder, "Boş bırakırsanız dosyalar videonun yanına yazılır.", stretch_control=True)
+        box.add_row("Çıktı klasörü", holder, "Çıktılar kaynak videodan bağımsız bu klasöre kaydedilir.", stretch_control=True)
         self.body.addWidget(box)
         self.body.addStretch(1)
 
@@ -799,7 +799,7 @@ class DonePage(Page):
         self.values["target"].setText(f"{languages.name_of(s.target_langs[0])} · {engine}" if s.target_langs
                                       else "Çeviri yapılmaz")
         self.values["profile"].setText(profile.name if profile else "")
-        self.values["output"].setText(s.output_dir or "Videonun yanı")
+        self.values["output"].setText(str(s.resolved_output_dir()))
         missing = bool(s.target_langs) and s.engine == "nllb" and not self._wizard.translate.nllb_is_ready()
         notes = []
         if self._wizard.check.panel.worker.is_running():

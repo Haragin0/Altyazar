@@ -264,3 +264,4 @@ def test_home_sections_and_new_dialog(qtbot, monkeypatch, tmp_path):
     assert home.new_sheet.isVisible()
     home.start_btn.click()
     assert calls == [True] and not home.new_sheet.isVisible()
+

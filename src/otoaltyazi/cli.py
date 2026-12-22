@@ -147,7 +147,7 @@ def _add_common(sp: argparse.ArgumentParser) -> None:
     sp.add_argument("--outputs", help="Çıktılar, virgülle: srt,vtt,ass,soft,hard")
     sp.add_argument("--bilingual", action="store_true",
                     help="Hedef dil altyazılarını orijinalle birlikte yaz (çift dilli: video.tr+en.srt)")
-    sp.add_argument("--out", dest="output_dir", help="Çıktı klasörü (varsayılan: videonun klasörü)")
+    sp.add_argument("--out", dest="output_dir", help="Çıktı klasörü (varsayılan: Belgeler/Altyazar)")
     sp.add_argument("--hard-langs", help="Videoya yakılacak diller (varsayılan: ilk hedef dil)")
     sp.add_argument("--hotwords", help="Tanınmasına yardım edilecek özel isim/terimler")
     sp.add_argument("--no-source-subs", action="store_true", help="Kaynak dildeki altyazıyı ekleme")
