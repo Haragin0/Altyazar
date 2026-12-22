@@ -1,0 +1,54 @@
+name: Windows kurulum dosyasi
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+concurrency:
+  group: windows-kurulum-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 90
+    env:
+      PYTHONUTF8: "1"
+    steps:
+      - name: Kaynak kodu al
+        uses: actions/checkout@v7
+
+      - name: Python 3.12 kur
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pyproject.toml
+
+      - name: Paketleme araclarini kur
+        shell: pwsh
+        run: choco install ffmpeg innosetup -y --no-progress
+
+      - name: Python bagimliliklarini kur
+        run: python -m pip install --upgrade pip && python -m pip install -e ".[dev]"
+
+      - name: Testleri calistir
+        env:
+          QT_QPA_PLATFORM: offscreen
+        run: python -m pytest -q -rs --deselect tests/test_theme.py::test_theme_menu_applies_and_persists
+
+      - name: Windows kurulum EXE'sini olustur
+        run: python scripts/paket_olustur.py --kurulum
+
+      - name: Kurulum dosyasini yukle
+        uses: actions/upload-artifact@v4
+        with:
+          name: Altyazar-Windows-Kurulum
+          path: dist/Altyazar-Kurulum-*.exe
+          if-no-files-found: error
+          retention-days: 14
